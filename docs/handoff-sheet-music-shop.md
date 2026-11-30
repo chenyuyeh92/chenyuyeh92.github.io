@@ -95,3 +95,9 @@ python3 -m pytest -q tools/test_make_preview.py
 - `cant-help-simple`（簡樸版・簡譜，2 頁，初級）NT$80；`cant-help-medium`（中等華麗版・五線譜，3 頁，中級）NT$100（負責人指定）
 - 音檔各一：simple 1 分 57 秒（上傳檔名 `Cant_Help_Falling_in_Love____.mp3`）、medium 2 分 31 秒（用頁數／長度對應，尚待負責人用耳朵確認）
 - 預覽 `--cut 1:0.812`（simple）、`--cut 1:0.79`（medium），都是露前 4 行
+
+## 2026-11-30（一）新增〈梁祝 The Butterfly Lovers〉三份
+- `butterfly-duet`（四手聯彈，19 頁）NT$150，音檔 `audio/butterfly-duet.mp3`（14 分鐘，14.7 MB）
+- `butterfly-easy-staff`（五線譜）、`butterfly-easy-jianpu`（簡譜），各 2 頁、初級、NT$80，共用 `audio/butterfly-easy.mp3`（1 分 50 秒）
+- 價格由負責人指定。預覽 `--cut 1:0.713`（duet，露前 2 大行＝前 8 小節）、`--cut 1:0.707`（五線譜）、`--cut 1:0.646`（簡譜）
+- 這次改用程式找第 1 頁各行之間的空白帶再決定 cut（目測的比例三份都切錯）
