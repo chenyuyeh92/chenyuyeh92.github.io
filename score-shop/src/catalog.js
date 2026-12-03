@@ -107,10 +107,17 @@ export const CATALOG = {
   },
   'butterfly-duet': {
     id: 'butterfly-duet',
-    title: '梁祝 The Butterfly Lovers（四手聯彈）',
-    subtitle: '何占豪、陳鋼・鋼琴四手聯彈',
+    title: '梁祝 The Butterfly Lovers（四手聯彈・簡單版）',
+    subtitle: '何占豪、陳鋼・鋼琴四手聯彈組曲・簡單版',
     price: 150,
     file: 'butterfly-duet.pdf',
+  },
+  'butterfly-duet-medium': {
+    id: 'butterfly-duet-medium',
+    title: '梁祝 The Butterfly Lovers（四手聯彈・中等版）',
+    subtitle: '何占豪、陳鋼・鋼琴四手聯彈組曲・中等版',
+    price: 200,
+    file: 'butterfly-duet-medium.pdf',
   },
   'butterfly-easy-staff': {
     id: 'butterfly-easy-staff',
