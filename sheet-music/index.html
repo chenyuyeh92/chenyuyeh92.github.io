@@ -36,10 +36,20 @@
     <div class="wrap">
       <p class="eyebrow">樂譜</p>
       <h1 class="page-title">鋼琴樂譜</h1>
-      <p class="intro">我自己改編的鋼琴譜。付費的樂譜都可以先看前幾行、聽完整音檔，喜歡再買；信用卡付款後，畫面上就會出現下載按鈕，也會寄一封信給你。另外還有可以免費下載的樂譜：我自己寫的原創歌曲〈巧克力薯餅〉，和聖誕歌〈Deck the Halls〉的簡易版、師生合奏版。</p>
+      <p class="intro">我自己改編的鋼琴譜。付費的樂譜都可以先看前幾行、聽完整音檔，喜歡再買；信用卡付款後，畫面上就會出現下載按鈕，也會寄一封信給你。另外還有可以免費下載的樂譜：我自己寫的原創歌曲〈巧克力薯餅〉，和聖誕歌〈Deck the Halls〉的簡易版、師生合奏版。可以按下面的按鈕，依難度、簡譜、四手聯彈來找譜。</p>
+
+      <div class="score-filter" role="group" aria-label="樂譜分類" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="easy" aria-pressed="false">簡單版</button>
+        <button type="button" data-filter="medium" aria-pressed="false">中等版</button>
+        <button type="button" data-filter="jianpu" aria-pressed="false">簡譜</button>
+        <button type="button" data-filter="duet" aria-pressed="false">四手聯彈・合奏</button>
+        <button type="button" data-filter="free" aria-pressed="false">免費</button>
+      </div>
+      <p class="score-filter-count" role="status" aria-live="polite"></p>
 
       <div class="score-grid">
-        <article class="score-card" id="love-like-you">
+        <article class="score-card" id="love-like-you" data-tags="medium">
           <h2>Love Like You</h2>
           <p class="score-meta">鋼琴改編（C 大調）・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -61,7 +71,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=love-like-you">購買（NT$100）</a>
         </article>
 
-        <article class="score-card" id="sabzeruz">
+        <article class="score-card" id="sabzeruz" data-tags="medium">
           <h2>Genshin Dance of Sabzeruz</h2>
           <p class="score-meta">原神・鋼琴改編・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -81,7 +91,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=sabzeruz">購買（NT$120）</a>
         </article>
 
-        <article class="score-card" id="fontaine-easy">
+        <article class="score-card" id="fontaine-easy" data-tags="easy">
           <h2>Genshin Fontaine Theme（簡單版）</h2>
           <p class="score-meta">原神・楓丹主題曲・簡單簡短版・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -102,7 +112,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=fontaine-easy">購買（NT$100）</a>
         </article>
 
-        <article class="score-card" id="fontaine-medium">
+        <article class="score-card" id="fontaine-medium" data-tags="medium">
           <h2>Genshin Fontaine Theme（中等版）</h2>
           <p class="score-meta">原神・楓丹主題曲・完整中等版・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -125,7 +135,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=fontaine-medium">購買（NT$150）</a>
         </article>
 
-        <article class="score-card" id="fontaine-duet">
+        <article class="score-card" id="fontaine-duet" data-tags="duet">
           <h2>Genshin Fontaine Theme（四手聯彈）</h2>
           <p class="score-meta">原神・楓丹主題曲・鋼琴四手聯彈・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -147,7 +157,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=fontaine-duet">購買（NT$150）</a>
         </article>
 
-        <article class="score-card" id="my-dearest">
+        <article class="score-card" id="my-dearest" data-tags="medium">
           <h2>My Dearest</h2>
           <p class="score-meta">罪惡王冠 Guilty Crown OP1・鋼琴改編・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -168,7 +178,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=my-dearest">購買（NT$120）</a>
         </article>
 
-        <article class="score-card" id="jinsei-yume-darake">
+        <article class="score-card" id="jinsei-yume-darake" data-tags="medium">
           <h2>人生は夢だらけ</h2>
           <p class="score-meta">Jinsei wa Yume Darake・作曲：椎名林檎 Sheena Ringo・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -191,7 +201,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=jinsei-yume-darake">購買（NT$100）</a>
         </article>
 
-        <article class="score-card" id="we-are-number-one">
+        <article class="score-card" id="we-are-number-one" data-tags="easy">
           <h2>We Are Number One</h2>
           <p class="score-meta">LazyTown 搗蛋鬼天地・作曲：Máni Svavarsson・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -207,7 +217,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=we-are-number-one">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="wish-upon-a-star">
+        <article class="score-card" id="wish-upon-a-star" data-tags="medium">
           <h2>When You Wish Upon a Star（爵士版）</h2>
           <p class="score-meta">木偶奇遇記 Pinocchio・作曲：Leigh Harline・爵士風改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -227,7 +237,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=wish-upon-a-star">購買（NT$120）</a>
         </article>
 
-        <article class="score-card" id="wish-easy-staff">
+        <article class="score-card" id="wish-easy-staff" data-tags="easy">
           <h2>When You Wish Upon a Star（簡易版・五線譜）</h2>
           <p class="score-meta">木偶奇遇記 Pinocchio・作曲：Leigh Harline・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -247,7 +257,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=wish-easy-staff">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="wish-easy-jianpu">
+        <article class="score-card" id="wish-easy-jianpu" data-tags="easy jianpu">
           <h2>When You Wish Upon a Star（簡易版・簡譜）</h2>
           <p class="score-meta">數字簡譜，不會看五線譜也能彈・作曲：Leigh Harline・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -267,7 +277,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=wish-easy-jianpu">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="tong-nian">
+        <article class="score-card" id="tong-nian" data-tags="easy jianpu">
           <h2>童年（簡易版・簡譜）</h2>
           <p class="score-meta">數字簡譜，不會看五線譜也能彈・作曲：羅大佑・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -283,7 +293,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=tong-nian">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="white-christmas">
+        <article class="score-card" id="white-christmas" data-tags="medium">
           <h2>White Christmas</h2>
           <p class="score-meta">聖誕經典・慢板爵士抒情・作曲：Irving Berlin・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -303,7 +313,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=white-christmas">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="cant-help-simple">
+        <article class="score-card" id="cant-help-simple" data-tags="easy jianpu">
           <h2>Can't Help Falling in Love（簡樸版・簡譜）</h2>
           <p class="score-meta">數字簡譜，不會看五線譜也能彈・貓王 Elvis Presley 名曲・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -323,7 +333,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=cant-help-simple">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="cant-help-medium">
+        <article class="score-card" id="cant-help-medium" data-tags="medium">
           <h2>Can't Help Falling in Love（中等華麗版）</h2>
           <p class="score-meta">五線譜・貓王 Elvis Presley 名曲・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -344,7 +354,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=cant-help-medium">購買（NT$100）</a>
         </article>
 
-        <article class="score-card" id="butterfly-duet">
+        <article class="score-card" id="butterfly-duet" data-tags="duet easy">
           <h2>梁祝 The Butterfly Lovers（四手聯彈・簡單版）</h2>
           <p class="score-meta">梁山伯與祝英台・鋼琴四手聯彈組曲・作曲：何占豪、陳鋼・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -383,7 +393,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=butterfly-duet">購買（NT$150）</a>
         </article>
 
-        <article class="score-card" id="butterfly-duet-medium">
+        <article class="score-card" id="butterfly-duet-medium" data-tags="duet medium">
           <h2>梁祝 The Butterfly Lovers（四手聯彈・中等版）</h2>
           <p class="score-meta">梁山伯與祝英台・鋼琴四手聯彈組曲・作曲：何占豪、陳鋼・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -424,7 +434,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=butterfly-duet-medium">購買（NT$200）</a>
         </article>
 
-        <article class="score-card" id="butterfly-easy-staff">
+        <article class="score-card" id="butterfly-easy-staff" data-tags="easy">
           <h2>梁祝 The Butterfly Lovers（簡易版・五線譜）</h2>
           <p class="score-meta">梁山伯與祝英台・作曲：何占豪、陳鋼・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -444,7 +454,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=butterfly-easy-staff">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="butterfly-easy-jianpu">
+        <article class="score-card" id="butterfly-easy-jianpu" data-tags="easy jianpu">
           <h2>梁祝 The Butterfly Lovers（簡易版・簡譜）</h2>
           <p class="score-meta">數字簡譜，不會看五線譜也能彈・作曲：何占豪、陳鋼・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -464,7 +474,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=butterfly-easy-jianpu">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="umi-easy-staff">
+        <article class="score-card" id="umi-easy-staff" data-tags="easy">
           <h2>海の声（簡單版・五線譜）</h2>
           <p class="score-meta">C 大調，好讀好彈・作曲：島袋優・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -484,7 +494,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=umi-easy-staff">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="umi-easy-jianpu">
+        <article class="score-card" id="umi-easy-jianpu" data-tags="easy jianpu">
           <h2>海の声（簡單版・簡譜）</h2>
           <p class="score-meta">數字簡譜，不會看五線譜也能彈・作曲：島袋優・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -504,7 +514,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=umi-easy-jianpu">購買（NT$80）</a>
         </article>
 
-        <article class="score-card" id="umi-original">
+        <article class="score-card" id="umi-original" data-tags="medium">
           <h2>海の声（原調版・E 大調）</h2>
           <p class="score-meta">跟原曲同一個調・作曲：島袋優・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -525,7 +535,7 @@
           <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=umi-original">購買（NT$100）</a>
         </article>
 
-        <article class="score-card" id="chocolate-hash-brown">
+        <article class="score-card" id="chocolate-hash-brown" data-tags="free">
           <h2>巧克力薯餅 Chocolate Hash Brown</h2>
           <p class="score-meta">原創歌曲・詞曲：Marco Yeh</p>
           <ul class="score-facts">
@@ -545,7 +555,7 @@
           <a class="btn btn-primary" href="free/chocolate-hash-brown.pdf" download="巧克力薯餅 Chocolate Hash Brown.pdf">免費下載 PDF</a>
         </article>
 
-        <article class="score-card" id="deck-the-halls-duet">
+        <article class="score-card" id="deck-the-halls-duet" data-tags="free duet easy">
           <h2>Deck the Halls（師生合奏版）</h2>
           <p class="score-meta">聖誕歌曲・威爾斯傳統民謠・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -565,7 +575,7 @@
           <a class="btn btn-primary" href="free/deck-the-halls-duet.pdf" download="Deck the Halls 師生合奏版.pdf">免費下載 PDF</a>
         </article>
 
-        <article class="score-card" id="deck-the-halls-easy">
+        <article class="score-card" id="deck-the-halls-easy" data-tags="free easy">
           <h2>Deck the Halls（簡易版）</h2>
           <p class="score-meta">聖誕歌曲・威爾斯傳統民謠・改編：Marco Yeh</p>
           <ul class="score-facts">
@@ -602,5 +612,30 @@
   <p>© 2026 葉宸佑</p>
   <p><a href="../">回首頁</a>　·　本網站沒有追蹤碼、不使用 cookie</p>
 </footer>
+<script>
+// 樂譜分類按鈕：每張卡片的 data-tags（easy 簡單、medium 中等、jianpu 簡譜、duet 四手聯彈／合奏、free 免費）
+(function () {
+  var bar = document.querySelector('.score-filter');
+  var count = document.querySelector('.score-filter-count');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.score-card[data-tags]'));
+  var buttons = Array.prototype.slice.call(bar.querySelectorAll('button'));
+  function has(card, f) { return f === 'all' || (' ' + card.dataset.tags + ' ').indexOf(' ' + f + ' ') >= 0; }
+  buttons.forEach(function (b) {
+    var n = cards.filter(function (c) { return has(c, b.dataset.filter); }).length;
+    b.insertAdjacentHTML('beforeend', ' <span class="n">' + n + '</span>');
+  });
+  function apply(f) {
+    var shown = 0;
+    cards.forEach(function (c) { var ok = has(c, f); c.hidden = !ok; if (ok) shown++; });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.filter === f)); });
+    count.textContent = f === 'all' ? '' : '顯示 ' + shown + ' 份樂譜';
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (b) apply(b.dataset.filter);
+  });
+  bar.hidden = false;
+})();
+</script>
 </body>
 </html>
