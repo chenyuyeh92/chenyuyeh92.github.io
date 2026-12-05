@@ -38,13 +38,13 @@
       <h1 class="page-title">鋼琴樂譜</h1>
       <p class="intro">我自己改編的鋼琴譜。付費的樂譜都可以先看前幾行、聽完整音檔，喜歡再買；信用卡付款後，畫面上就會出現下載按鈕，也會寄一封信給你。另外還有可以免費下載的樂譜：我自己寫的原創歌曲〈巧克力薯餅〉，和聖誕歌〈Deck the Halls〉的簡易版、師生合奏版。可以按下面的按鈕，依難度、簡譜、四手聯彈來找譜。</p>
 
-      <div class="score-filter" role="group" aria-label="樂譜分類" hidden>
-        <button type="button" data-filter="all" aria-pressed="true">全部</button>
-        <button type="button" data-filter="easy" aria-pressed="false">簡單版</button>
-        <button type="button" data-filter="medium" aria-pressed="false">中等版</button>
-        <button type="button" data-filter="jianpu" aria-pressed="false">簡譜</button>
-        <button type="button" data-filter="duet" aria-pressed="false">四手聯彈・合奏</button>
-        <button type="button" data-filter="free" aria-pressed="false">免費</button>
+      <div class="score-filter" role="group" aria-label="樂譜分類 Filter scores" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">全部 <span class="en" lang="en">All</span></button>
+        <button type="button" data-filter="easy" aria-pressed="false">簡單版 <span class="en" lang="en">Easy</span></button>
+        <button type="button" data-filter="medium" aria-pressed="false">中等版 <span class="en" lang="en">Intermediate</span></button>
+        <button type="button" data-filter="jianpu" aria-pressed="false">簡譜 <span class="en" lang="en">Numbered Notation</span></button>
+        <button type="button" data-filter="duet" aria-pressed="false">四手聯彈・合奏 <span class="en" lang="en">Piano Duet</span></button>
+        <button type="button" data-filter="free" aria-pressed="false">免費 <span class="en" lang="en">Free</span></button>
       </div>
       <p class="score-filter-count" role="status" aria-live="polite"></p>
 
@@ -628,7 +628,7 @@
     var shown = 0;
     cards.forEach(function (c) { var ok = has(c, f); c.hidden = !ok; if (ok) shown++; });
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.filter === f)); });
-    count.textContent = f === 'all' ? '' : '顯示 ' + shown + ' 份樂譜';
+    count.innerHTML = f === 'all' ? '' : '顯示 ' + shown + ' 份樂譜 · <span lang="en">Showing ' + shown + (shown === 1 ? ' score' : ' scores') + '</span>';
   }
   bar.addEventListener('click', function (e) {
     var b = e.target.closest('button');

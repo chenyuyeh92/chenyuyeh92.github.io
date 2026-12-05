@@ -172,6 +172,7 @@ footer a { color: var(--muted); }
 .score-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
 .score-filter button { font: inherit; font-size: .95rem; font-weight: 700; min-height: 44px; padding: 6px 16px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
 .score-filter button .n { font-family: var(--latin); font-weight: 400; color: var(--muted); font-size: .85em; }
+.score-filter button .en { font-family: var(--latin); font-weight: 400; font-size: .85em; }
 .score-filter button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .score-filter button[aria-pressed="true"] .n { color: inherit; opacity: .85; }
 .score-filter-count { margin-top: 10px; color: var(--muted); font-size: .9rem; }
