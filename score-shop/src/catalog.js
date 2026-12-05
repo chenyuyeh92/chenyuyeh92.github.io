@@ -133,6 +133,27 @@ export const CATALOG = {
     price: 80,
     file: 'butterfly-easy-jianpu.pdf',
   },
+  'umi-easy-staff': {
+    id: 'umi-easy-staff',
+    title: '海の声（簡單版・五線譜）',
+    subtitle: '島袋優・鋼琴簡單版（C 大調）',
+    price: 80,
+    file: 'umi-easy-staff.pdf',
+  },
+  'umi-easy-jianpu': {
+    id: 'umi-easy-jianpu',
+    title: '海の声（簡單版・簡譜）',
+    subtitle: '島袋優・鋼琴簡單版（C 大調）・數字簡譜',
+    price: 80,
+    file: 'umi-easy-jianpu.pdf',
+  },
+  'umi-original': {
+    id: 'umi-original',
+    title: '海の声（原調版・E 大調）',
+    subtitle: '島袋優・鋼琴改編（E 大調原調）',
+    price: 100,
+    file: 'umi-original.pdf',
+  },
 };
 
 export function getItem(id) {

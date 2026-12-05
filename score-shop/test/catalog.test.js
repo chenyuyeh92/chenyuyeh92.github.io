@@ -22,6 +22,9 @@ describe('catalog', () => {
     expect(getItem('butterfly-duet-medium').price).toBe(200);
     expect(getItem('butterfly-easy-staff').price).toBe(80);
     expect(getItem('butterfly-easy-jianpu').price).toBe(80);
+    expect(getItem('umi-easy-staff').price).toBe(80);
+    expect(getItem('umi-easy-jianpu').price).toBe(80);
+    expect(getItem('umi-original').price).toBe(100);
   });
   it('不存在的商品回傳 null', () => {
     expect(getItem('nope')).toBeNull();
