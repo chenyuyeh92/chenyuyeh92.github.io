@@ -117,3 +117,6 @@ python3 -m pytest -q tools/test_make_preview.py
 - `sheet-music/index.html` 每張 `.score-card` 都有 `data-tags`：easy（簡單版）、medium（中等版）、jianpu（簡譜）、duet（四手聯彈・合奏）、free（免費），可多個、空白隔開
 - **以後新增樂譜，卡片一定要加 `data-tags`**，不然那張只會出現在「全部」；按鈕上的數量是程式自動算的
 - 樣式在 `style.css` 最後的 `.score-filter`；程式在 index.html 最下面的 `<script>`
+
+### 2026-12-06 更換海の声原調版
+- 負責人傳來新版 `umi-original`（同樣 3 頁、E 大調，第 2、3 頁音符有修改）和新音檔。已換掉雲端付費 PDF（比對過一致）、第 2–3 頁試看圖、`audio/umi-original.mp3`；第 1 頁沒變。網址加 `?v=2` 讓手機不吃舊快取。價格 NT$100 不變。
