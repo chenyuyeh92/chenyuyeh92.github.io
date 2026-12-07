@@ -120,3 +120,6 @@ python3 -m pytest -q tools/test_make_preview.py
 
 ### 2026-12-06 更換海の声原調版
 - 負責人傳來新版 `umi-original`（同樣 3 頁、E 大調，第 2、3 頁音符有修改）和新音檔。已換掉雲端付費 PDF（比對過一致）、第 2–3 頁試看圖、`audio/umi-original.mp3`；第 1 頁沒變。網址加 `?v=2` 讓手機不吃舊快取。價格 NT$100 不變。
+
+### 2026-12-07 新增梁祝鋼琴獨奏版
+- `butterfly-solo`（6 頁、中級、分類「中等版」）NT$120，音檔 `audio/butterfly-solo.mp3`（5 分 46 秒），試看第 1 頁前 4 行。雲端 PDF 比對一致，商店已部署，購買頁顯示 NT$120。

@@ -133,6 +133,13 @@ export const CATALOG = {
     price: 80,
     file: 'butterfly-easy-jianpu.pdf',
   },
+  'butterfly-solo': {
+    id: 'butterfly-solo',
+    title: '梁祝 The Butterfly Lovers（鋼琴獨奏版）',
+    subtitle: '何占豪、陳鋼・鋼琴獨奏・中級',
+    price: 120,
+    file: 'butterfly-solo.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',
