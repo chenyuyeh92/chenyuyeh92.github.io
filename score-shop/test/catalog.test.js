@@ -23,6 +23,8 @@ describe('catalog', () => {
     expect(getItem('butterfly-easy-staff').price).toBe(80);
     expect(getItem('butterfly-easy-jianpu').price).toBe(80);
     expect(getItem('butterfly-solo').price).toBe(120);
+    expect(getItem('snowman-staff').price).toBe(100);
+    expect(getItem('snowman-jianpu').price).toBe(80);
     expect(getItem('umi-easy-staff').price).toBe(80);
     expect(getItem('umi-easy-jianpu').price).toBe(80);
     expect(getItem('umi-original').price).toBe(100);

@@ -123,3 +123,6 @@ python3 -m pytest -q tools/test_make_preview.py
 
 ### 2026-12-07 新增梁祝鋼琴獨奏版
 - `butterfly-solo`（6 頁、中級、分類「中等版」）NT$120，音檔 `audio/butterfly-solo.mp3`（5 分 46 秒），試看第 1 頁前 4 行。雲端 PDF 比對一致，商店已部署，購買頁顯示 NT$120。
+
+### 2026-12-09 新增 Snowman（Sia）
+- `snowman-staff`（五線譜・降 D 大調，3 頁，中級，分類 medium）NT$100；`snowman-jianpu`（簡譜・C 大調，3 頁，分類 easy jianpu）NT$80。同一首改編，調不同，所以**各用自己的音檔**（`audio/snowman-staff.mp3`、`audio/snowman-jianpu.mp3`，都是 2 分 50 秒）。音檔配對先用檔名推，再用音高分析確認過（五線譜音檔以降 D 大調的音為主、簡譜音檔以 C 大調的音為主），沒有人耳聽過。雲端 PDF 比對一致，商店已部署。

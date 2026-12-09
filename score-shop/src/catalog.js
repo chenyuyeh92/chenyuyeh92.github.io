@@ -140,6 +140,20 @@ export const CATALOG = {
     price: 120,
     file: 'butterfly-solo.pdf',
   },
+  'snowman-staff': {
+    id: 'snowman-staff',
+    title: 'Snowman（五線譜・降 D 大調）',
+    subtitle: 'Sia・鋼琴改編・五線譜・降 D 大調',
+    price: 100,
+    file: 'snowman-staff.pdf',
+  },
+  'snowman-jianpu': {
+    id: 'snowman-jianpu',
+    title: 'Snowman（簡譜・C 大調）',
+    subtitle: 'Sia・鋼琴改編・數字簡譜・C 大調',
+    price: 80,
+    file: 'snowman-jianpu.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',
