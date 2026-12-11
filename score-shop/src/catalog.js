@@ -175,6 +175,27 @@ export const CATALOG = {
     price: 100,
     file: 'senbonzakura-medium.pdf',
   },
+  'lianren-jianpu': {
+    id: 'lianren-jianpu',
+    title: '戀人（簡單版・簡譜）',
+    subtitle: '李榮浩・鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'lianren-jianpu.pdf',
+  },
+  'lianren-easy': {
+    id: 'lianren-easy',
+    title: '戀人（簡單版・五線譜）',
+    subtitle: '李榮浩・鋼琴簡單版・五線譜',
+    price: 80,
+    file: 'lianren-easy.pdf',
+  },
+  'lianren-medium': {
+    id: 'lianren-medium',
+    title: '戀人（中等版・五線譜）',
+    subtitle: '李榮浩・鋼琴中等版・五線譜',
+    price: 100,
+    file: 'lianren-medium.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',

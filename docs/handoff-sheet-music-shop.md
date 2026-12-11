@@ -129,3 +129,6 @@ python3 -m pytest -q tools/test_make_preview.py
 
 ### 2026-12-11 新增千本桜（黒うさP）
 - `senbonzakura-jianpu`（簡單版・簡譜）NT$80、`senbonzakura-easy`（簡單版・五線譜）NT$80、`senbonzakura-medium`（中等版・五線譜）NT$100，各 5 頁。簡譜和簡單版五線譜共用 `audio/senbonzakura-easy.mp3`（5 分 22 秒，♩=116）；中等版用 `audio/senbonzakura-medium.mp3`（4 分 21 秒，♩=144）。音檔配對是用速度比例推算（長度比 1.235 對 144/116=1.241），沒有人耳聽過。雲端 PDF 比對一致，商店已部署。
+
+### 2026-12-12 新增戀人（李榮浩）
+- `lianren-jianpu`（簡單版・簡譜，C 調）NT$80、`lianren-easy`（簡單版・五線譜，C 大調）NT$80、`lianren-medium`（中等版・五線譜，降 A 大調）NT$100，各 3 頁。價格沿用千本桜（負責人說「一樣」）。簡譜和簡單版共用 `audio/lianren-easy.mp3`（4 分 19 秒，♩=74）；中等版用 `audio/lianren-medium.mp3`（4 分 41 秒，♩=68）。配對用檔名和速度比例推算，沒有人耳聽過。雲端 PDF 比對一致，商店已部署。
