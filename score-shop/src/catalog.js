@@ -154,6 +154,27 @@ export const CATALOG = {
     price: 80,
     file: 'snowman-jianpu.pdf',
   },
+  'senbonzakura-jianpu': {
+    id: 'senbonzakura-jianpu',
+    title: '千本桜（簡單版・簡譜）',
+    subtitle: '黒うさP・鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'senbonzakura-jianpu.pdf',
+  },
+  'senbonzakura-easy': {
+    id: 'senbonzakura-easy',
+    title: '千本桜（簡單版・五線譜）',
+    subtitle: '黒うさP・鋼琴簡單版・五線譜',
+    price: 80,
+    file: 'senbonzakura-easy.pdf',
+  },
+  'senbonzakura-medium': {
+    id: 'senbonzakura-medium',
+    title: '千本桜（中等版・五線譜）',
+    subtitle: '黒うさP・鋼琴中等版・五線譜',
+    price: 100,
+    file: 'senbonzakura-medium.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',

@@ -25,6 +25,9 @@ describe('catalog', () => {
     expect(getItem('butterfly-solo').price).toBe(120);
     expect(getItem('snowman-staff').price).toBe(100);
     expect(getItem('snowman-jianpu').price).toBe(80);
+    expect(getItem('senbonzakura-jianpu').price).toBe(80);
+    expect(getItem('senbonzakura-easy').price).toBe(80);
+    expect(getItem('senbonzakura-medium').price).toBe(100);
     expect(getItem('umi-easy-staff').price).toBe(80);
     expect(getItem('umi-easy-jianpu').price).toBe(80);
     expect(getItem('umi-original').price).toBe(100);
