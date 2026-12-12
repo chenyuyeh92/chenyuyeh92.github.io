@@ -132,3 +132,6 @@ python3 -m pytest -q tools/test_make_preview.py
 
 ### 2026-12-12 新增戀人（李榮浩）
 - `lianren-jianpu`（簡單版・簡譜，C 調）NT$80、`lianren-easy`（簡單版・五線譜，C 大調）NT$80、`lianren-medium`（中等版・五線譜，降 A 大調）NT$100，各 3 頁。價格沿用千本桜（負責人說「一樣」）。簡譜和簡單版共用 `audio/lianren-easy.mp3`（4 分 19 秒，♩=74）；中等版用 `audio/lianren-medium.mp3`（4 分 41 秒，♩=68）。配對用檔名和速度比例推算，沒有人耳聽過。雲端 PDF 比對一致，商店已部署。
+
+### 2026-12-12 新增三拜紅塵涼（尹昔眠）
+- `sanbai-jianpu`（簡單版・簡譜，C 調，2 頁）NT$80、`sanbai-easy`（簡單版・五線譜，C 大調，3 頁）NT$80、`sanbai-medium`（中等版・五線譜，F 大調，3 頁）NT$100。價格、分類照戀人。簡譜和簡單版共用 `audio/sanbai-easy.mp3`，中等版用 `audio/sanbai-medium.mp3`（都是 3 分 1 秒，♩=69，兩個檔內容不同＝兩個調）。配對用檔名有沒有 C 推算，沒有人耳聽過。雲端 PDF 比對一致，商店已部署。
