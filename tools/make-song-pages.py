@@ -375,7 +375,7 @@ def version_html(song, c, hint):
         buy, note = "免費下載 PDF", "不用填資料，按了就下載"
     else:
         buy, note = "購買這份樂譜", "信用卡付款後，馬上可以下載 PDF"
-    return f"""        <article class="version" id="{c['id']}">
+    return f"""        <article class="version" id="{c['id']}" data-tags="{' '.join(c['tags'])}">
           <div class="version-head">
             <h2><small>{esc(song['name'])}</small>{c['version']}</h2>
             <p class="en" lang="en">{version_en(c['version'])}</p>
@@ -416,7 +416,7 @@ def page(song, src, catalog):
     pick = ""
     if len(cards) > 1:
         picks = "\n".join(
-            f"""          <li><a href="#{c['id']}">
+            f"""          <li data-tags="{' '.join(c['tags'])}"><a href="#{c['id']}">
             <b>{c['version']}</b>
             <span class="en" lang="en">{version_en(c['version'])}</span>
             <span class="hint">{esc(h)}</span>
@@ -546,7 +546,17 @@ def update_catalog(src, catalog):
         tags = sorted({t for c in cards for t in c["tags"]})
         for c in cards:
             old[c["id"]] = song["slug"]
-        items.append(f"""        <li class="score-card" data-tags="{' '.join(tags)}">{tile(song, cards, song['slug'] + '/')}</li>""")
+        # 按分類按鈕時，格子裡「幾種版本・NT$幾起」換成只算那一類的（例：梁祝按四手聯彈＝兩種版本・NT$150 起）
+        # 縮圖也一樣：換成那一類最後一個版本的譜；不是按四手聯彈時，先挑獨奏的譜（梁祝按簡單版不要出現四手聯彈的譜）
+        def thumb(t):
+            hit = [c for c in cards if t in c["tags"]]
+            solo = [c for c in hit if "duet" not in c["tags"]]
+            return (solo if t != "duet" and solo else hit)[-1]["img_src"]
+        per_tag = "".join(
+            f' data-price-{t}="{esc(price_line([c for c in cards if t in c["tags"]]))}" data-img-{t}="{thumb(t)}"'
+            for t in tags
+        )
+        items.append(f"""        <li class="score-card" data-tags="{' '.join(tags)}"{per_tag}>{tile(song, cards, song['slug'] + '/')}</li>""")
     block = (
         MARK_A
         + '      <ul class="related-grid song-list">\n'
