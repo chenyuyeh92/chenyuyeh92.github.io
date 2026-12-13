@@ -255,3 +255,9 @@ footer a { color: var(--muted); }
 .related-grid .price { font-family: var(--latin); color: var(--accent); font-weight: 700; }
 @media (min-width: 1000px) { .song-list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .song-list li.score-card[hidden] { display: none; }
+/* 從總覽頁的分類按鈕點進來（網址有 ?only=duet 這類）：歌曲頁只顯示那一類的版本，song-page.js 控制 */
+.versions .version[hidden], .version-pick li[hidden], .only-bar[hidden] { display: none; }
+.only-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; padding: 12px 16px; background: var(--surface); border: 1px solid var(--accent); border-radius: 12px; font-size: .95rem; }
+.only-bar b { color: var(--accent); }
+.only-bar button { font: inherit; font-size: .9rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--ink); cursor: pointer; }
+.only-bar button:hover { border-color: var(--accent); }
