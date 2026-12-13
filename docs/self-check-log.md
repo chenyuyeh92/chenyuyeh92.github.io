@@ -133,3 +133,10 @@
 - 改了：tools/make-song-pages.py、style.css、三首歌曲頁（重新產生）。
 - 小幫手（sonnet）找到 2 點：版本卡片多了一列英文，格線列數沒跟著改（已修）；英文歌名那行半透明（深綠底白字，對比夠，未改）。修正後未複查。
 - 檢討：在卡片裡加新的一行時，要順手看那個容器有沒有寫死列數。
+
+## 2026-12-13 全部樂譜改成「每首歌一個網頁」＋總覽頁改目錄
+- 改了：卡片搬到 tools/score-cards.html；tools/make-song-pages.py 產生 18 個歌曲頁、總覽頁目錄、舊錨點轉址；style.css、sitemap.xml、robots.txt。
+- 小幫手（sonnet）用腳本實查：連結、圖片、音檔、價格（對 catalog.js）、37 張卡片跟原本比都沒有漏。
+- 找到並修掉：總覽頁篩選按鈕按了不會藏（CSS 的 display 蓋過 hidden）；「二種版本」改「兩種」；robots.txt 擋掉 /tools/；Can't Help 中等版補上「五線譜」；Snowman 改寫「演唱：Sia」。修正後未複查。
+- 沒改：付款完成頁只回總覽頁；舊連結會先閃一下總覽頁再跳轉；「中等華麗版」英文只寫 Intermediate。
+- 檢討：把共用的 class（score-card）拿去別的版面重用時，要檢查 [hidden] 這類規則會不會被新規則蓋掉；之後這類「清單可篩選」的改動，交出去前自己按一次篩選按鈕。

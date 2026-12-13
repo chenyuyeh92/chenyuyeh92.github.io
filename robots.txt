@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /tools/
 Sitemap: https://chenyuyeh92.github.io/sitemap.xml

@@ -249,3 +249,9 @@ footer a { color: var(--muted); }
 .song-en { font-size: .95rem; letter-spacing: .08em; opacity: .8; margin-top: 8px; }
 .version-pick .en, .version-head .en { color: var(--muted); font-size: .8rem; letter-spacing: .04em; }
 .version-head .en { margin-top: 2px; }
+/* 樂譜總覽頁的目錄：每首歌一格（跟歌曲頁的「其他鋼琴譜」同一個樣子） */
+.song-list { margin-top: 14px; gap: 22px 16px; }
+.song-list li.score-card { background: none; border: 0; border-radius: 0; padding: 0; display: block; }
+.related-grid .price { font-family: var(--latin); color: var(--accent); font-weight: 700; }
+@media (min-width: 1000px) { .song-list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.song-list li.score-card[hidden] { display: none; }
