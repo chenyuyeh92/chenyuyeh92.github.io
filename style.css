@@ -1,4 +1,4 @@
-/* 葉宸佑 鋼琴課（chenyuyeh92.github.io）：GitHub Pages 靜態網站，沒有追蹤碼、沒有外部字型、沒有嵌入第三方內容 */
+/* 葉宸佑 鋼琴課（chenyuyeh92.github.io）：GitHub Pages 靜態網站，沒有嵌入第三方內容；首頁和樂譜頁有 Cloudflare 瀏覽統計，每首歌的網頁另外載入 Google Fonts 的標題字型 */
 /* 版面：手機為主的單欄；大螢幕時照片和文字並排。顏色取自禮服照：深綠牆、酒紅玫瑰、銅色 */
 :root {
   --bg: #f2f5f1;          /* 帶一點綠的白 */
@@ -179,3 +179,73 @@ footer a { color: var(--muted); }
 .score-filter-count + .score-grid { margin-top: 14px; }
 .score-card[hidden] { display: none; }
 .score-filter[hidden] { display: none; }
+/* 每首歌自己的網頁（sheet-music/<slug>/，由 tools/make-song-pages.py 產生） */
+/* 版面：最上面深綠色一整條（歌名＋一張斜放的譜），下面是選版本、每個版本一塊、其他歌 */
+@media (prefers-reduced-motion: no-preference) { :root:has(.song-page) { scroll-behavior: smooth; } }
+.song-hero { --brass: #d6b577; position: relative; overflow: hidden; background: var(--green); color: var(--on-green); }
+.song-hero::before { content: ""; position: absolute; inset: auto 0 70px 0; height: 49px; background: repeating-linear-gradient(to bottom, var(--brass) 0 1px, transparent 1px 12px); opacity: .45; }
+.song-hero .wrap { position: relative; display: grid; gap: 28px; padding-top: 22px; }
+.crumbs { font-size: .9rem; opacity: .8; }
+.crumbs a { color: inherit; }
+.song-title { font-size: clamp(2.7rem, 12.5vw, 4.6rem); font-weight: 900; line-height: 1.15; margin-top: 16px; }
+.song-title small { display: block; font-family: var(--sans); font-size: 1.05rem; font-weight: 400; letter-spacing: .3em; color: var(--brass); margin-top: 10px; }
+.song-credit { font-size: .88rem; opacity: .75; margin-top: 10px; }
+.song-paper { justify-self: center; width: min(84%, 360px); height: clamp(200px, 56vw, 320px); transform: rotate(-2.5deg); }
+.song-paper img { width: 100%; background: #fff; border-radius: 3px; box-shadow: 0 26px 50px -14px rgb(0 0 0 / .6); }
+.song-body { display: grid; gap: 48px; }
+.song-h { font-size: 1.5rem; }
+.version-pick { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 12px; }
+.version-pick a { display: grid; gap: 6px; height: 100%; align-content: start; grid-template-rows: auto auto 1fr auto; padding: 18px 18px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-decoration: none; transition: border-color .15s; }
+.version-pick a:hover { border-color: var(--accent); }
+.version-pick b { font-family: var(--serif); font-size: 1.2rem; line-height: 1.4; }
+.version-pick .hint { color: var(--muted); font-size: .95rem; line-height: 1.6; }
+.version-pick .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--line); }
+.version-pick .lv { font-size: .85rem; color: var(--muted); }
+.version-pick .price { font-family: var(--latin); font-weight: 700; font-size: 1.15rem; color: var(--accent); }
+.pick-note { color: var(--muted); font-size: .9rem; margin-top: 14px; max-width: 40em; }
+.versions { display: grid; gap: 24px; }
+.version { scroll-margin-top: 104px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px 18px; display: grid; gap: 22px; grid-template-areas: "head" "paper" "buy"; }
+.version:target { border-color: var(--brass); }
+.version-head { grid-area: head; display: grid; gap: 10px; align-content: start; }
+.version-paper { grid-area: paper; display: grid; gap: 12px; align-content: start; }
+.version h2 { font-size: 1.6rem; }
+.version h2 small { display: block; font-family: var(--sans); font-size: .9rem; font-weight: 700; color: color-mix(in srgb, var(--brass) 65%, var(--ink)); }
+.version-hint { color: var(--muted); }
+.version-paper .score-preview { margin: 0; }
+.version-paper .score-preview img { box-shadow: 0 16px 32px -18px rgb(0 0 0 / .4); }
+.version-buy { grid-area: buy; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding-top: 20px; border-top: 1px solid var(--line); }
+.version-buy .score-price { font-size: 1.9rem; line-height: 1; }
+.version-buy .btn { flex: 1 1 200px; }
+.version-buy-note { flex-basis: 100%; font-size: .85rem; color: var(--muted); }
+.player-label { font-size: .85rem; color: var(--muted); margin-top: 8px; }
+.player audio { width: 100%; }
+.player-on { display: flex; align-items: center; gap: 12px; padding: 8px 16px 8px 8px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); }
+.player-on audio { display: none; }
+.player-btn { flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; padding: 0; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; cursor: pointer; }
+.player-btn:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+.player-btn svg { width: 24px; height: 24px; fill: currentColor; }
+.player-btn .i-pause, .is-playing .player-btn .i-play { display: none; }
+.is-playing .player-btn .i-pause { display: block; }
+.player-seek { flex: 1; min-width: 0; height: 28px; margin: 0; accent-color: var(--accent); }
+.player-time { flex: none; font-family: var(--latin); font-size: .9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.related-grid { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.related-grid a { display: grid; gap: 4px; color: var(--ink); text-decoration: none; }
+.related-grid img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 10px; background: #fff; margin-bottom: 6px; }
+.related-grid b { font-family: var(--serif); font-size: 1.1rem; line-height: 1.4; }
+.related-grid span { font-size: .85rem; color: var(--muted); }
+.related-all { margin-top: 20px; }
+.song-body .score-howto { margin-top: 0; }
+@media (min-width: 760px) {
+  .song-hero::before { bottom: 26px; }
+  .song-hero .wrap { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 48px; padding-top: 34px; }
+  .song-hero-text { padding-bottom: 52px; align-self: center; }
+  .song-paper { width: 100%; max-width: 400px; height: 440px; align-self: end; }
+  .version-pick { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .version { padding: 32px; gap: 28px 44px; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr); grid-template-rows: auto 1fr; grid-template-areas: "paper head" "paper buy"; }
+  .version-buy { align-self: start; }
+  .related-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+/* 英文小字：給用英文搜尋的人看，中文旁邊的輔助 */
+.song-en { font-size: .95rem; letter-spacing: .08em; opacity: .8; margin-top: 8px; }
+.version-pick .en, .version-head .en { color: var(--muted); font-size: .8rem; letter-spacing: .04em; }
+.version-head .en { margin-top: 2px; }
