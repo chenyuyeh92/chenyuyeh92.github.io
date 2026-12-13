@@ -16,8 +16,9 @@
 </head>
 <body>
 <!-- 樂譜專區（設計：docs/superpowers/specs/2026-11-09-sheet-music-shop-design.md）
-     購買按鈕連到 score-shop（Cloudflare Worker）。商店網址如果不同，把所有 https://score-shop.mozart-shop.workers.dev 換掉。
-     價格要跟 score-shop/src/catalog.js 一致。預覽圖用 tools/make-preview.py 產生；付費的完整 PDF 不放在這裡；免費樂譜放在 free/。 -->
+     這頁下面的歌曲目錄和每首歌的網頁（sheet-music/<代號>/）都由 tools/make-song-pages.py 產生；樂譜卡片的資料在 tools/score-cards.html。
+     購買按鈕連到 score-shop（Cloudflare Worker）。價格要跟 score-shop/src/catalog.js 一致。
+     預覽圖用 tools/make-preview.py 產生；付費的完整 PDF 不放在這裡；免費樂譜放在 free/。 -->
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../">葉宸佑 鋼琴課<small>Chen-Yu Yeh Piano</small></a>
@@ -36,7 +37,7 @@
     <div class="wrap">
       <p class="eyebrow">樂譜</p>
       <h1 class="page-title">鋼琴樂譜</h1>
-      <p class="intro">我自己改編的鋼琴譜。付費的樂譜都可以先看前幾行、聽完整音檔，喜歡再買；信用卡付款後，畫面上就會出現下載按鈕，也會寄一封信給你。另外還有可以免費下載的樂譜：我自己寫的原創歌曲〈巧克力薯餅〉，和聖誕歌〈Deck the Halls〉的簡易版、師生合奏版。可以按下面的按鈕，依難度、簡譜、四手聯彈來找譜。</p>
+      <p class="intro">我自己改編的鋼琴譜。付費的樂譜都可以先看前幾行、聽完整音檔，喜歡再買；信用卡付款後，畫面上就會出現下載按鈕，也會寄一封信給你。另外還有可以免費下載的樂譜：我自己寫的原創歌曲〈巧克力薯餅〉，和聖誕歌〈Deck the Halls〉的簡易版、師生合奏版。點歌名進去，可以看每個版本的試看、試聽和價格。也可以按下面的按鈕，依難度、簡譜、四手聯彈來找。</p>
 
       <div class="score-filter" role="group" aria-label="樂譜分類 Filter scores" hidden>
         <button type="button" data-filter="all" aria-pressed="true">全部 <span class="en" lang="en">All</span></button>
@@ -48,809 +49,118 @@
       </div>
       <p class="score-filter-count" role="status" aria-live="polite"></p>
 
-      <div class="score-grid">
-        <article class="score-card" id="love-like-you" data-tags="medium">
-          <h2>Love Like You</h2>
-          <p class="score-meta">鋼琴改編（C 大調）・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中級</li><li>4 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/love-like-you-1.webp" alt="Love Like You 樂譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1274" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/love-like-you-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1274" loading="lazy">
-            <img src="img/love-like-you-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1274" loading="lazy">
-            <img src="img/love-like-you-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1274" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/love-like-you.mp3" aria-label="Love Like You 完整音檔（2 分 7 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 7 秒）</p>
-          <p class="score-price">NT$100</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=love-like-you">購買（NT$100）</a>
-        </article>
-
-        <article class="score-card" id="sabzeruz" data-tags="medium">
-          <h2>Genshin Dance of Sabzeruz</h2>
-          <p class="score-meta">原神・鋼琴改編・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/sabzeruz-1.webp" alt="Genshin Dance of Sabzeruz 樂譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/sabzeruz-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/sabzeruz.mp3" aria-label="Genshin Dance of Sabzeruz 完整音檔（2 分 1 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 1 秒）</p>
-          <p class="score-price">NT$120</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=sabzeruz">購買（NT$120）</a>
-        </article>
-
-        <article class="score-card" id="fontaine-easy" data-tags="easy">
-          <h2>Genshin Fontaine Theme（簡單版）</h2>
-          <p class="score-meta">原神・楓丹主題曲・簡單簡短版・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>簡單</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/fontaine-easy-1.webp" alt="Genshin Fontaine Theme 簡單版樂譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/fontaine-easy-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/fontaine-easy-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/fontaine-easy.mp3" aria-label="Genshin Fontaine Theme 簡單版完整音檔（2 分 9 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 9 秒）</p>
-          <p class="score-price">NT$100</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=fontaine-easy">購買（NT$100）</a>
-        </article>
-
-        <article class="score-card" id="fontaine-medium" data-tags="medium">
-          <h2>Genshin Fontaine Theme（中等版）</h2>
-          <p class="score-meta">原神・楓丹主題曲・完整中等版・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中級</li><li>5 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/fontaine-medium-1.webp" alt="Genshin Fontaine Theme 中等版樂譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/fontaine-medium-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/fontaine-medium-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/fontaine-medium-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/fontaine-medium-5.webp" alt="第 5 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/fontaine-medium.mp3" aria-label="Genshin Fontaine Theme 中等版完整音檔（4 分 18 秒）"></audio>
-          <p class="score-audio-note">完整音檔（4 分 18 秒）</p>
-          <p class="score-price">NT$150</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=fontaine-medium">購買（NT$150）</a>
-        </article>
-
-        <article class="score-card" id="fontaine-duet" data-tags="duet">
-          <h2>Genshin Fontaine Theme（四手聯彈）</h2>
-          <p class="score-meta">原神・楓丹主題曲・鋼琴四手聯彈・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>四手聯彈</li><li>4 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/fontaine-duet-1.webp" alt="Genshin Fontaine Theme 四手聯彈樂譜第 1 頁預覽：前 2 大行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 14 小節</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/fontaine-duet-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/fontaine-duet-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/fontaine-duet-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/fontaine-duet.mp3" aria-label="Genshin Fontaine Theme 四手聯彈完整音檔（2 分 10 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 10 秒）</p>
-          <p class="score-price">NT$150</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=fontaine-duet">購買（NT$150）</a>
-        </article>
-
-        <article class="score-card" id="my-dearest" data-tags="medium">
-          <h2>My Dearest</h2>
-          <p class="score-meta">罪惡王冠 Guilty Crown OP1・鋼琴改編・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中級</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/my-dearest-1.webp" alt="My Dearest 樂譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/my-dearest-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/my-dearest-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/my-dearest.mp3" aria-label="My Dearest 完整音檔（3 分 17 秒）"></audio>
-          <p class="score-audio-note">完整音檔（3 分 17 秒）</p>
-          <p class="score-price">NT$120</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=my-dearest">購買（NT$120）</a>
-        </article>
-
-        <article class="score-card" id="jinsei-yume-darake" data-tags="medium">
-          <h2>人生は夢だらけ</h2>
-          <p class="score-meta">Jinsei wa Yume Darake・作曲：椎名林檎 Sheena Ringo・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中級</li><li>5 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/jinsei-yume-darake-1.webp" alt="人生は夢だらけ 樂譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/jinsei-yume-darake-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/jinsei-yume-darake-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/jinsei-yume-darake-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/jinsei-yume-darake-5.webp" alt="第 5 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/jinsei-yume-darake.mp3" aria-label="人生は夢だらけ 完整音檔（4 分 00 秒）"></audio>
-          <p class="score-audio-note">完整音檔（4 分 00 秒）</p>
-          <p class="score-price">NT$100</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=jinsei-yume-darake">購買（NT$100）</a>
-        </article>
-
-        <article class="score-card" id="we-are-number-one" data-tags="easy">
-          <h2>We Are Number One</h2>
-          <p class="score-meta">LazyTown 搗蛋鬼天地・作曲：Máni Svavarsson・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初中級</li><li>1 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/we-are-number-one-1.webp" alt="We Are Number One 樂譜預覽：前 2 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 2 行（全曲只有 1 頁）</figcaption>
-          </figure>
-          <audio controls preload="none" src="audio/we-are-number-one.mp3" aria-label="We Are Number One 完整音檔（47 秒）"></audio>
-          <p class="score-audio-note">完整音檔（47 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=we-are-number-one">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="wish-upon-a-star" data-tags="medium">
-          <h2>When You Wish Upon a Star（爵士版）</h2>
-          <p class="score-meta">木偶奇遇記 Pinocchio・作曲：Leigh Harline・爵士風改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中高級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/wish-upon-a-star-1.webp" alt="When You Wish Upon a Star 爵士版樂譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/wish-upon-a-star-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/wish-upon-a-star.mp3" aria-label="When You Wish Upon a Star 爵士版 完整音檔（1 分 37 秒）"></audio>
-          <p class="score-audio-note">完整音檔（1 分 37 秒）</p>
-          <p class="score-price">NT$120</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=wish-upon-a-star">購買（NT$120）</a>
-        </article>
-
-        <article class="score-card" id="wish-easy-staff" data-tags="easy">
-          <h2>When You Wish Upon a Star（簡易版・五線譜）</h2>
-          <p class="score-meta">木偶奇遇記 Pinocchio・作曲：Leigh Harline・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/wish-easy-staff-1.webp" alt="When You Wish Upon a Star 簡易版五線譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/wish-easy-staff-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/wish-easy.mp3" aria-label="When You Wish Upon a Star 簡易版（五線譜）完整音檔（1 分 37 秒）"></audio>
-          <p class="score-audio-note">完整音檔（1 分 37 秒，五線譜和簡譜是同一首）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=wish-easy-staff">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="wish-easy-jianpu" data-tags="easy jianpu">
-          <h2>When You Wish Upon a Star（簡易版・簡譜）</h2>
-          <p class="score-meta">數字簡譜，不會看五線譜也能彈・作曲：Leigh Harline・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/wish-easy-jianpu-1.webp" alt="When You Wish Upon a Star 簡易版簡譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1274" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/wish-easy-jianpu-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1274" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/wish-easy.mp3" aria-label="When You Wish Upon a Star 簡易版（簡譜）完整音檔（1 分 37 秒）"></audio>
-          <p class="score-audio-note">完整音檔（1 分 37 秒，五線譜和簡譜是同一首）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=wish-easy-jianpu">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="tong-nian" data-tags="easy jianpu">
-          <h2>童年（簡易版・簡譜）</h2>
-          <p class="score-meta">數字簡譜，不會看五線譜也能彈・作曲：羅大佑・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初級</li><li>1 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/tong-nian-1.webp" alt="童年 簡易版簡譜預覽：前 2 行清楚，後面打了馬賽克" width="900" height="1274" loading="lazy">
-            <figcaption>試看：前 2 行（全曲只有 1 頁）</figcaption>
-          </figure>
-          <audio controls preload="none" src="audio/tong-nian.mp3" aria-label="童年 簡易版 完整音檔（1 分 45 秒）"></audio>
-          <p class="score-audio-note">完整音檔（1 分 45 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=tong-nian">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="white-christmas" data-tags="medium">
-          <h2>White Christmas</h2>
-          <p class="score-meta">聖誕經典・慢板爵士抒情・作曲：Irving Berlin・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/white-christmas-1.webp" alt="White Christmas 第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/white-christmas-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/white-christmas.mp3" aria-label="White Christmas 完整音檔（2 分 12 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 12 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=white-christmas">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="cant-help-simple" data-tags="easy jianpu">
-          <h2>Can't Help Falling in Love（簡樸版・簡譜）</h2>
-          <p class="score-meta">數字簡譜，不會看五線譜也能彈・貓王 Elvis Presley 名曲・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/cant-help-simple-1.webp" alt="Can't Help Falling in Love 簡樸版簡譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1274" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/cant-help-simple-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1274" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/cant-help-simple.mp3" aria-label="Can't Help Falling in Love 簡樸版 完整音檔（1 分 57 秒）"></audio>
-          <p class="score-audio-note">完整音檔（1 分 57 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=cant-help-simple">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="cant-help-medium" data-tags="medium">
-          <h2>Can't Help Falling in Love（中等華麗版）</h2>
-          <p class="score-meta">五線譜・貓王 Elvis Presley 名曲・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中級</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/cant-help-medium-1.webp" alt="Can't Help Falling in Love 中等華麗版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/cant-help-medium-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/cant-help-medium-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/cant-help-medium.mp3" aria-label="Can't Help Falling in Love 中等華麗版 完整音檔（2 分 31 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 31 秒）</p>
-          <p class="score-price">NT$100</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=cant-help-medium">購買（NT$100）</a>
-        </article>
-
-        <article class="score-card" id="butterfly-solo" data-tags="medium">
-          <h2>梁祝 The Butterfly Lovers（鋼琴獨奏版）</h2>
-          <p class="score-meta">鋼琴獨奏・作曲：何占豪、陳鋼・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中級</li><li>6 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/butterfly-solo-1.webp" alt="梁祝 鋼琴獨奏版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/butterfly-solo-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-solo-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-solo-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-solo-5.webp" alt="第 5 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-solo-6.webp" alt="第 6 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/butterfly-solo.mp3" aria-label="梁祝 鋼琴獨奏版 完整音檔（5 分 46 秒）"></audio>
-          <p class="score-audio-note">完整音檔（5 分 46 秒）</p>
-          <p class="score-price">NT$120</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=butterfly-solo">購買（NT$120）</a>
-        </article>
-
-        <article class="score-card" id="butterfly-duet" data-tags="duet easy">
-          <h2>梁祝 The Butterfly Lovers（四手聯彈・簡單版）</h2>
-          <p class="score-meta">梁山伯與祝英台・鋼琴四手聯彈組曲・作曲：何占豪、陳鋼・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>四手聯彈・簡單版</li><li>21 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/butterfly-duet-1.webp" alt="梁祝 四手聯彈簡單版第 1 頁預覽：前 2 大行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 8 小節</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/butterfly-duet-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-5.webp" alt="第 5 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-6.webp" alt="第 6 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-7.webp" alt="第 7 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-8.webp" alt="第 8 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-9.webp" alt="第 9 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-10.webp" alt="第 10 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-11.webp" alt="第 11 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-12.webp" alt="第 12 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-13.webp" alt="第 13 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-14.webp" alt="第 14 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-15.webp" alt="第 15 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-16.webp" alt="第 16 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-17.webp" alt="第 17 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-18.webp" alt="第 18 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-19.webp" alt="第 19 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-20.webp" alt="第 20 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-21.webp" alt="第 21 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/butterfly-duet.mp3" aria-label="梁祝 四手聯彈簡單版 完整音檔（13 分 38 秒）"></audio>
-          <p class="score-audio-note">完整音檔（13 分 38 秒）</p>
-          <p class="score-price">NT$150</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=butterfly-duet">購買（NT$150）</a>
-        </article>
-
-        <article class="score-card" id="butterfly-duet-medium" data-tags="duet medium">
-          <h2>梁祝 The Butterfly Lovers（四手聯彈・中等版）</h2>
-          <p class="score-meta">梁山伯與祝英台・鋼琴四手聯彈組曲・作曲：何占豪、陳鋼・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>四手聯彈・中等版</li><li>23 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/butterfly-duet-medium-1.webp" alt="梁祝 四手聯彈中等版第 1 頁預覽：第 1 頁清楚，後面的頁打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：第 1 頁（前 7 小節）</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/butterfly-duet-medium-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-5.webp" alt="第 5 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-6.webp" alt="第 6 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-7.webp" alt="第 7 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-8.webp" alt="第 8 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-9.webp" alt="第 9 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-10.webp" alt="第 10 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-11.webp" alt="第 11 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-12.webp" alt="第 12 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-13.webp" alt="第 13 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-14.webp" alt="第 14 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-15.webp" alt="第 15 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-16.webp" alt="第 16 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-17.webp" alt="第 17 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-18.webp" alt="第 18 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-19.webp" alt="第 19 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-20.webp" alt="第 20 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-21.webp" alt="第 21 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-22.webp" alt="第 22 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/butterfly-duet-medium-23.webp" alt="第 23 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/butterfly-duet-medium.mp3" aria-label="梁祝 四手聯彈中等版 完整音檔（13 分 38 秒）"></audio>
-          <p class="score-audio-note">完整音檔（13 分 38 秒）</p>
-          <p class="score-price">NT$200</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=butterfly-duet-medium">購買（NT$200）</a>
-        </article>
-
-        <article class="score-card" id="butterfly-easy-staff" data-tags="easy">
-          <h2>梁祝 The Butterfly Lovers（簡易版・五線譜）</h2>
-          <p class="score-meta">梁山伯與祝英台・作曲：何占豪、陳鋼・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/butterfly-easy-staff-1.webp" alt="梁祝 簡易版五線譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/butterfly-easy-staff-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/butterfly-easy.mp3" aria-label="梁祝 簡易版（五線譜）完整音檔（1 分 50 秒）"></audio>
-          <p class="score-audio-note">完整音檔（1 分 50 秒，五線譜和簡譜是同一首）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=butterfly-easy-staff">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="butterfly-easy-jianpu" data-tags="easy jianpu">
-          <h2>梁祝 The Butterfly Lovers（簡易版・簡譜）</h2>
-          <p class="score-meta">數字簡譜，不會看五線譜也能彈・作曲：何占豪、陳鋼・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/butterfly-easy-jianpu-1.webp" alt="梁祝 簡易版簡譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1274" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/butterfly-easy-jianpu-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1274" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/butterfly-easy.mp3" aria-label="梁祝 簡易版（簡譜）完整音檔（1 分 50 秒）"></audio>
-          <p class="score-audio-note">完整音檔（1 分 50 秒，五線譜和簡譜是同一首）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=butterfly-easy-jianpu">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="umi-easy-staff" data-tags="easy">
-          <h2>海の声（簡單版・五線譜）</h2>
-          <p class="score-meta">C 大調，好讀好彈・作曲：島袋優・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/umi-easy-staff-1.webp" alt="海の声 簡單版五線譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/umi-easy-staff-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/umi-easy.mp3" aria-label="海の声 簡單版（五線譜）完整音檔（2 分 42 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 42 秒，五線譜和簡譜是同一首）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=umi-easy-staff">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="umi-easy-jianpu" data-tags="easy jianpu">
-          <h2>海の声（簡單版・簡譜）</h2>
-          <p class="score-meta">數字簡譜，不會看五線譜也能彈・作曲：島袋優・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初級</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/umi-easy-jianpu-1.webp" alt="海の声 簡單版簡譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1274" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/umi-easy-jianpu-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1274" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/umi-easy.mp3" aria-label="海の声 簡單版（簡譜）完整音檔（2 分 42 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 42 秒，五線譜和簡譜是同一首）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=umi-easy-jianpu">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="umi-original" data-tags="medium">
-          <h2>海の声（原調版・E 大調）</h2>
-          <p class="score-meta">跟原曲同一個調・作曲：島袋優・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>中級</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/umi-original-1.webp" alt="海の声 原調版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/umi-original-2.webp?v=2" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/umi-original-3.webp?v=2" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/umi-original.mp3?v=2" aria-label="海の声 原調版 完整音檔（2 分 42 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 42 秒）</p>
-          <p class="score-price">NT$100</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=umi-original">購買（NT$100）</a>
-        </article>
-
-        <article class="score-card" id="snowman-staff" data-tags="medium">
-          <h2>Snowman（五線譜・降 D 大調）</h2>
-          <p class="score-meta">作曲：Sia・改編：Marco Yeh・5 個降記號</p>
-          <ul class="score-facts">
-            <li>中級</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/snowman-staff-1.webp" alt="Snowman 五線譜版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/snowman-staff-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/snowman-staff-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/snowman-staff.mp3" aria-label="Snowman 五線譜版 完整音檔（2 分 50 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 50 秒）</p>
-          <p class="score-price">NT$100</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=snowman-staff">購買（NT$100）</a>
-        </article>
-
-        <article class="score-card" id="snowman-jianpu" data-tags="easy jianpu">
-          <h2>Snowman（簡譜・C 大調）</h2>
-          <p class="score-meta">作曲：Sia・改編：Marco Yeh・數字簡譜，C 調沒有黑鍵</p>
-          <ul class="score-facts">
-            <li>入門・簡譜</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/snowman-jianpu-1.webp" alt="Snowman 簡譜版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/snowman-jianpu-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/snowman-jianpu-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/snowman-jianpu.mp3" aria-label="Snowman 簡譜版 完整音檔（2 分 50 秒）"></audio>
-          <p class="score-audio-note">完整音檔（2 分 50 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=snowman-jianpu">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="senbonzakura-jianpu" data-tags="easy jianpu">
-          <h2>千本桜（簡單版・簡譜）</h2>
-          <p class="score-meta">作曲：黒うさP・改編：Marco Yeh・數字簡譜</p>
-          <ul class="score-facts">
-            <li>入門・簡譜</li><li>5 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/senbonzakura-jianpu-1.webp" alt="千本桜 簡譜版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/senbonzakura-jianpu-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/senbonzakura-jianpu-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/senbonzakura-jianpu-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/senbonzakura-jianpu-5.webp" alt="第 5 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/senbonzakura-easy.mp3" aria-label="千本桜 簡譜版 完整音檔（5 分 22 秒）"></audio>
-          <p class="score-audio-note">完整音檔（5 分 22 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=senbonzakura-jianpu">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="senbonzakura-easy" data-tags="easy">
-          <h2>千本桜（簡單版・五線譜）</h2>
-          <p class="score-meta">作曲：黒うさP・改編：Marco Yeh・五線譜</p>
-          <ul class="score-facts">
-            <li>初級</li><li>5 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/senbonzakura-easy-1.webp" alt="千本桜 簡單版五線譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/senbonzakura-easy-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/senbonzakura-easy-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/senbonzakura-easy-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/senbonzakura-easy-5.webp" alt="第 5 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/senbonzakura-easy.mp3" aria-label="千本桜 簡單版五線譜 完整音檔（5 分 22 秒）"></audio>
-          <p class="score-audio-note">完整音檔（5 分 22 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=senbonzakura-easy">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="senbonzakura-medium" data-tags="medium">
-          <h2>千本桜（中等版・五線譜）</h2>
-          <p class="score-meta">作曲：黒うさP・改編：Marco Yeh・五線譜</p>
-          <ul class="score-facts">
-            <li>中級</li><li>5 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/senbonzakura-medium-1.webp" alt="千本桜 中等版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/senbonzakura-medium-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/senbonzakura-medium-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/senbonzakura-medium-4.webp" alt="第 4 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/senbonzakura-medium-5.webp" alt="第 5 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/senbonzakura-medium.mp3" aria-label="千本桜 中等版 完整音檔（4 分 21 秒）"></audio>
-          <p class="score-audio-note">完整音檔（4 分 21 秒）</p>
-          <p class="score-price">NT$100</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=senbonzakura-medium">購買（NT$100）</a>
-        </article>
-
-        <article class="score-card" id="lianren-jianpu" data-tags="easy jianpu">
-          <h2>戀人（簡單版・簡譜）</h2>
-          <p class="score-meta">作曲：李榮浩・改編：Marco Yeh・數字簡譜，C 調</p>
-          <ul class="score-facts">
-            <li>入門・簡譜</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/lianren-jianpu-1.webp" alt="戀人 簡譜版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/lianren-jianpu-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/lianren-jianpu-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/lianren-easy.mp3" aria-label="戀人 簡譜版 完整音檔（4 分 19 秒）"></audio>
-          <p class="score-audio-note">完整音檔（4 分 19 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=lianren-jianpu">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="lianren-easy" data-tags="easy">
-          <h2>戀人（簡單版・五線譜）</h2>
-          <p class="score-meta">作曲：李榮浩・改編：Marco Yeh・五線譜，C 大調</p>
-          <ul class="score-facts">
-            <li>初級</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/lianren-easy-1.webp" alt="戀人 簡單版五線譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/lianren-easy-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/lianren-easy-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/lianren-easy.mp3" aria-label="戀人 簡單版五線譜 完整音檔（4 分 19 秒）"></audio>
-          <p class="score-audio-note">完整音檔（4 分 19 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=lianren-easy">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="lianren-medium" data-tags="medium">
-          <h2>戀人（中等版・五線譜）</h2>
-          <p class="score-meta">作曲：李榮浩・改編：Marco Yeh・五線譜，降 A 大調</p>
-          <ul class="score-facts">
-            <li>中級</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/lianren-medium-1.webp" alt="戀人 中等版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/lianren-medium-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/lianren-medium-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/lianren-medium.mp3" aria-label="戀人 中等版 完整音檔（4 分 41 秒）"></audio>
-          <p class="score-audio-note">完整音檔（4 分 41 秒）</p>
-          <p class="score-price">NT$100</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=lianren-medium">購買（NT$100）</a>
-        </article>
-
-        <article class="score-card" id="sanbai-jianpu" data-tags="easy jianpu">
-          <h2>三拜紅塵涼（簡單版・簡譜）</h2>
-          <p class="score-meta">作曲：廉山、是珊珊阿・演唱：尹昔眠・改編：Marco Yeh・數字簡譜，C 調</p>
-          <ul class="score-facts">
-            <li>入門・簡譜</li><li>2 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/sanbai-jianpu-1.webp" alt="三拜紅塵涼 簡譜版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/sanbai-jianpu-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/sanbai-easy.mp3" aria-label="三拜紅塵涼 簡譜版 完整音檔（3 分 1 秒）"></audio>
-          <p class="score-audio-note">完整音檔（3 分 1 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=sanbai-jianpu">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="sanbai-easy" data-tags="easy">
-          <h2>三拜紅塵涼（簡單版・五線譜）</h2>
-          <p class="score-meta">作曲：廉山、是珊珊阿・演唱：尹昔眠・改編：Marco Yeh・五線譜，C 大調</p>
-          <ul class="score-facts">
-            <li>初級</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/sanbai-easy-1.webp" alt="三拜紅塵涼 簡單版五線譜第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/sanbai-easy-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/sanbai-easy-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/sanbai-easy.mp3" aria-label="三拜紅塵涼 簡單版五線譜 完整音檔（3 分 1 秒）"></audio>
-          <p class="score-audio-note">完整音檔（3 分 1 秒）</p>
-          <p class="score-price">NT$80</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=sanbai-easy">購買（NT$80）</a>
-        </article>
-
-        <article class="score-card" id="sanbai-medium" data-tags="medium">
-          <h2>三拜紅塵涼（中等版・五線譜）</h2>
-          <p class="score-meta">作曲：廉山、是珊珊阿・演唱：尹昔眠・改編：Marco Yeh・五線譜，F 大調</p>
-          <ul class="score-facts">
-            <li>中級</li><li>3 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/sanbai-medium-1.webp" alt="三拜紅塵涼 中等版第 1 頁預覽：前 4 行清楚，後面打了馬賽克" width="900" height="1273" loading="lazy">
-            <figcaption>試看：前 4 行</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁（已打馬賽克）</summary>
-            <img src="img/sanbai-medium-2.webp" alt="第 2 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-            <img src="img/sanbai-medium-3.webp" alt="第 3 頁預覽（馬賽克）" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/sanbai-medium.mp3" aria-label="三拜紅塵涼 中等版 完整音檔（3 分 1 秒）"></audio>
-          <p class="score-audio-note">完整音檔（3 分 1 秒）</p>
-          <p class="score-price">NT$100</p>
-          <a class="btn btn-primary" href="https://score-shop.mozart-shop.workers.dev/buy?item=sanbai-medium">購買（NT$100）</a>
-        </article>
-
-        <article class="score-card" id="chocolate-hash-brown" data-tags="free">
-          <h2>巧克力薯餅 Chocolate Hash Brown</h2>
-          <p class="score-meta">原創歌曲・詞曲：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>旋律＋歌詞＋和弦</li><li>4 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/chocolate-hash-brown-1.webp" alt="巧克力薯餅樂譜第 1 頁" width="900" height="1273" loading="lazy">
-            <figcaption>免費樂譜，整份都可以看</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁</summary>
-            <img src="img/chocolate-hash-brown-2.webp" alt="第 2 頁" width="900" height="1273" loading="lazy">
-            <img src="img/chocolate-hash-brown-3.webp" alt="第 3 頁" width="900" height="1273" loading="lazy">
-            <img src="img/chocolate-hash-brown-4.webp" alt="第 4 頁" width="900" height="1273" loading="lazy">
-          </details>
-          <p class="score-price">免費</p>
-          <a class="btn btn-primary" href="free/chocolate-hash-brown.pdf" download="巧克力薯餅 Chocolate Hash Brown.pdf">免費下載 PDF</a>
-        </article>
-
-        <article class="score-card" id="deck-the-halls-duet" data-tags="free duet easy">
-          <h2>Deck the Halls（師生合奏版）</h2>
-          <p class="score-meta">聖誕歌曲・威爾斯傳統民謠・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初學者＋老師</li><li>2 頁（合奏總譜＋學生分譜）</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/deck-the-halls-duet-1.webp" alt="Deck the Halls 師生合奏版第 1 頁：上面兩行學生、下面兩行老師" width="900" height="1273" loading="lazy">
-            <figcaption>免費樂譜，整份都可以看：學生彈簡單旋律，老師伴奏</figcaption>
-          </figure>
-          <details class="score-more">
-            <summary>看其他頁</summary>
-            <img src="img/deck-the-halls-duet-2.webp" alt="第 2 頁：學生分譜" width="900" height="1273" loading="lazy">
-          </details>
-          <audio controls preload="none" src="audio/deck-the-halls-duet.mp3" aria-label="Deck the Halls 師生合奏版 完整音檔（45 秒）"></audio>
-          <p class="score-audio-note">完整音檔（45 秒）</p>
-          <p class="score-price">免費</p>
-          <a class="btn btn-primary" href="free/deck-the-halls-duet.pdf" download="Deck the Halls 師生合奏版.pdf">免費下載 PDF</a>
-        </article>
-
-        <article class="score-card" id="deck-the-halls-easy" data-tags="free easy">
-          <h2>Deck the Halls（簡易版）</h2>
-          <p class="score-meta">聖誕歌曲・威爾斯傳統民謠・改編：Marco Yeh</p>
-          <ul class="score-facts">
-            <li>初學者</li><li>1 頁</li><li>PDF</li>
-          </ul>
-          <figure class="score-preview">
-            <img src="img/deck-the-halls-easy-1.webp" alt="Deck the Halls 簡易版樂譜" width="900" height="1273" loading="lazy">
-            <figcaption>免費樂譜，整份都可以看：右手旋律，左手一個音</figcaption>
-          </figure>
-          <audio controls preload="none" src="audio/deck-the-halls-easy.mp3" aria-label="Deck the Halls 簡易版 完整音檔（44 秒）"></audio>
-          <p class="score-audio-note">完整音檔（44 秒）</p>
-          <p class="score-price">免費</p>
-          <a class="btn btn-primary" href="free/deck-the-halls-easy.pdf" download="Deck the Halls 簡易版.pdf">免費下載 PDF</a>
-        </article>
-      </div>
+      <!-- 目錄開始：由 tools/make-song-pages.py 產生，不要手改；卡片資料在 tools/score-cards.html -->
+      <ul class="related-grid song-list">
+        <li class="score-card" data-tags="easy jianpu medium"><a href="umi-no-koe/">
+            <img src="img/umi-original-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>海の声</b>
+            <span>海之聲</span>
+            <span class="price">三種版本・NT$80 起</span>
+          </a></li>
+        <li class="score-card" data-tags="easy jianpu medium"><a href="san-bai-hong-chen-liang/">
+            <img src="img/sanbai-medium-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>三拜紅塵涼</b>
+            <span>San Bai Hong Chen Liang</span>
+            <span class="price">三種版本・NT$80 起</span>
+          </a></li>
+        <li class="score-card" data-tags="easy jianpu medium"><a href="lian-ren/">
+            <img src="img/lianren-medium-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>戀人</b>
+            <span>Lian Ren</span>
+            <span class="price">三種版本・NT$80 起</span>
+          </a></li>
+        <li class="score-card" data-tags="easy jianpu medium"><a href="senbonzakura/">
+            <img src="img/senbonzakura-medium-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>千本桜</b>
+            <span>千本櫻</span>
+            <span class="price">三種版本・NT$80 起</span>
+          </a></li>
+        <li class="score-card" data-tags="easy jianpu medium"><a href="snowman/">
+            <img src="img/snowman-staff-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>Snowman</b>
+            <span class="price">兩種版本・NT$80 起</span>
+          </a></li>
+        <li class="score-card" data-tags="duet easy jianpu medium"><a href="liang-zhu-butterfly-lovers/">
+            <img src="img/butterfly-duet-medium-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>梁祝</b>
+            <span>梁山伯與祝英台</span>
+            <span class="price">五種版本・NT$80 起</span>
+          </a></li>
+        <li class="score-card" data-tags="easy jianpu medium"><a href="cant-help-falling-in-love/">
+            <img src="img/cant-help-medium-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>Can&#x27;t Help Falling in Love</b>
+            <span>貓王 Elvis Presley</span>
+            <span class="price">兩種版本・NT$80 起</span>
+          </a></li>
+        <li class="score-card" data-tags="easy jianpu medium"><a href="when-you-wish-upon-a-star/">
+            <img src="img/wish-upon-a-star-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>When You Wish Upon a Star</b>
+            <span>木偶奇遇記</span>
+            <span class="price">三種版本・NT$80 起</span>
+          </a></li>
+        <li class="score-card" data-tags="medium"><a href="white-christmas/">
+            <img src="img/white-christmas-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>White Christmas</b>
+            <span>聖誕經典・慢板爵士</span>
+            <span class="price">NT$80</span>
+          </a></li>
+        <li class="score-card" data-tags="easy jianpu"><a href="tong-nian/">
+            <img src="img/tong-nian-1.webp" alt="" width="900" height="1274" loading="lazy">
+            <b>童年</b>
+            <span>Tong Nian (Childhood)</span>
+            <span class="price">NT$80</span>
+          </a></li>
+        <li class="score-card" data-tags="easy"><a href="we-are-number-one/">
+            <img src="img/we-are-number-one-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>We Are Number One</b>
+            <span>LazyTown</span>
+            <span class="price">NT$80</span>
+          </a></li>
+        <li class="score-card" data-tags="medium"><a href="jinsei-wa-yume-darake/">
+            <img src="img/jinsei-yume-darake-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>人生は夢だらけ</b>
+            <span>Jinsei wa Yume Darake</span>
+            <span class="price">NT$100</span>
+          </a></li>
+        <li class="score-card" data-tags="medium"><a href="my-dearest/">
+            <img src="img/my-dearest-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>My Dearest</b>
+            <span>罪惡王冠 OP1</span>
+            <span class="price">NT$120</span>
+          </a></li>
+        <li class="score-card" data-tags="duet easy medium"><a href="genshin-fontaine-theme/">
+            <img src="img/fontaine-duet-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>Fontaine Theme</b>
+            <span>原神・楓丹主題曲</span>
+            <span class="price">三種版本・NT$100 起</span>
+          </a></li>
+        <li class="score-card" data-tags="medium"><a href="genshin-dance-of-sabzeruz/">
+            <img src="img/sabzeruz-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>Dance of Sabzeruz</b>
+            <span>原神</span>
+            <span class="price">NT$120</span>
+          </a></li>
+        <li class="score-card" data-tags="medium"><a href="love-like-you/">
+            <img src="img/love-like-you-1.webp" alt="" width="900" height="1274" loading="lazy">
+            <b>Love Like You</b>
+            <span>Steven Universe</span>
+            <span class="price">NT$100</span>
+          </a></li>
+        <li class="score-card" data-tags="duet easy free"><a href="deck-the-halls/">
+            <img src="img/deck-the-halls-duet-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>Deck the Halls</b>
+            <span>聖誕歌・免費</span>
+            <span class="price">兩種版本・免費下載</span>
+          </a></li>
+        <li class="score-card" data-tags="free"><a href="chocolate-hash-brown/">
+            <img src="img/chocolate-hash-brown-1.webp" alt="" width="900" height="1273" loading="lazy">
+            <b>巧克力薯餅</b>
+            <span>原創歌曲・免費</span>
+            <span class="price">免費下載</span>
+          </a></li>
+      </ul>
+      <script>/* 舊的連結（#卡片代號）轉到那首歌的網頁 */(function(){var m={"umi-easy-jianpu":"umi-no-koe","umi-easy-staff":"umi-no-koe","umi-original":"umi-no-koe","sanbai-jianpu":"san-bai-hong-chen-liang","sanbai-easy":"san-bai-hong-chen-liang","sanbai-medium":"san-bai-hong-chen-liang","lianren-jianpu":"lian-ren","lianren-easy":"lian-ren","lianren-medium":"lian-ren","senbonzakura-jianpu":"senbonzakura","senbonzakura-easy":"senbonzakura","senbonzakura-medium":"senbonzakura","snowman-jianpu":"snowman","snowman-staff":"snowman","butterfly-easy-jianpu":"liang-zhu-butterfly-lovers","butterfly-easy-staff":"liang-zhu-butterfly-lovers","butterfly-solo":"liang-zhu-butterfly-lovers","butterfly-duet":"liang-zhu-butterfly-lovers","butterfly-duet-medium":"liang-zhu-butterfly-lovers","cant-help-simple":"cant-help-falling-in-love","cant-help-medium":"cant-help-falling-in-love","wish-easy-jianpu":"when-you-wish-upon-a-star","wish-easy-staff":"when-you-wish-upon-a-star","wish-upon-a-star":"when-you-wish-upon-a-star","white-christmas":"white-christmas","tong-nian":"tong-nian","we-are-number-one":"we-are-number-one","jinsei-yume-darake":"jinsei-wa-yume-darake","my-dearest":"my-dearest","fontaine-easy":"genshin-fontaine-theme","fontaine-medium":"genshin-fontaine-theme","fontaine-duet":"genshin-fontaine-theme","sabzeruz":"genshin-dance-of-sabzeruz","love-like-you":"love-like-you","deck-the-halls-easy":"deck-the-halls","deck-the-halls-duet":"deck-the-halls","chocolate-hash-brown":"chocolate-hash-brown"},h=location.hash.slice(1);if(m.hasOwnProperty(h))location.replace(m[h]+'/#'+h);})();</script>
+      <!-- 目錄結束 -->
 
       <div class="note score-howto">
         <p><b>付費樂譜怎麼買、怎麼拿到</b></p>
@@ -873,7 +183,7 @@
   <p><a href="../">回首頁</a>　·　本頁用 Cloudflare Web Analytics 統計瀏覽次數（不使用 cookie、不記錄個人資料）</p>
 </footer>
 <script>
-// 樂譜分類按鈕：每張卡片的 data-tags（easy 簡單、medium 中等、jianpu 簡譜、duet 四手聯彈／合奏、free 免費）
+// 樂譜分類按鈕：目錄裡每首歌的 data-tags（這首歌所有版本的分類合起來）（easy 簡單、medium 中等、jianpu 簡譜、duet 四手聯彈／合奏、free 免費）
 (function () {
   var bar = document.querySelector('.score-filter');
   var count = document.querySelector('.score-filter-count');
@@ -888,7 +198,7 @@
     var shown = 0;
     cards.forEach(function (c) { var ok = has(c, f); c.hidden = !ok; if (ok) shown++; });
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.filter === f)); });
-    count.innerHTML = f === 'all' ? '' : '顯示 ' + shown + ' 份樂譜 · <span lang="en">Showing ' + shown + (shown === 1 ? ' score' : ' scores') + '</span>';
+    count.innerHTML = f === 'all' ? '' : '顯示 ' + shown + ' 首 · <span lang="en">Showing ' + shown + (shown === 1 ? ' song' : ' songs') + '</span>';
   }
   bar.addEventListener('click', function (e) {
     var b = e.target.closest('button');
