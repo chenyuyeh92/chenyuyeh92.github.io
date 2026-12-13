@@ -135,3 +135,6 @@ python3 -m pytest -q tools/test_make_preview.py
 
 ### 2026-12-12 新增三拜紅塵涼（尹昔眠）
 - `sanbai-jianpu`（簡單版・簡譜，C 調，2 頁）NT$80、`sanbai-easy`（簡單版・五線譜，C 大調，3 頁）NT$80、`sanbai-medium`（中等版・五線譜，F 大調，3 頁）NT$100。價格、分類照戀人。簡譜和簡單版共用 `audio/sanbai-easy.mp3`，中等版用 `audio/sanbai-medium.mp3`（都是 3 分 1 秒，♩=69，兩個檔內容不同＝兩個調）。配對用檔名有沒有 C 推算，沒有人耳聽過。雲端 PDF 比對一致，商店已部署。
+
+### 2026-12-13 裝瀏覽統計
+- 首頁和樂譜頁加了 Cloudflare Web Analytics（token 是公開的，放在網頁裡沒關係）。頁尾原本寫「沒有追蹤碼」，改成「用 Cloudflare 統計瀏覽次數（不使用 cookie、不記錄個人資料）」。App 介紹／隱私權頁沒有裝。數字在 Cloudflare 後台 Web Analytics 看。
