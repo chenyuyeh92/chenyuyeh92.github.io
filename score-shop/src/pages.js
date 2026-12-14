@@ -52,6 +52,7 @@ ${error ? `<p class="error" role="alert">${e(error)}</p>` : ''}
 <button class="btn" type="submit">前往付款（信用卡）</button>
 </form>
 <ul class="hint">
+<li>目前只收台灣發行的信用卡。<span lang="en">Taiwan-issued credit cards only for now.</span></li>
 <li>付款由綠界科技處理，本站不會看到你的卡號。</li>
 <li>付款完成後請等畫面自動跳回本站，會出現下載按鈕，同時寄一封信給你。</li>
 <li>下載連結 ${DOWNLOAD_DAYS} 天內有效，最多下載 ${DOWNLOAD_TIMES} 次。</li>
