@@ -65,6 +65,18 @@ SONGS = [
         "same": True,
     },
     {
+        "slug": "a-dream-is-a-wish-your-heart-makes",
+        "name": "A Dream Is a Wish Your Heart Makes",
+        "sub": "仙履奇緣",
+        "by": "仙履奇緣 Cinderella",
+        "title": "A Dream Is a Wish Your Heart Makes 鋼琴譜 Piano Sheet Music｜仙履奇緣 Cinderella｜簡譜・五線譜｜Marco Yeh 改編",
+        "credit": "出自：仙履奇緣 Cinderella・作曲：Mack David、Al Hoffman、Jerry Livingston・鋼琴改編：Marco Yeh",
+        "description": "仙履奇緣（灰姑娘）A Dream Is a Wish Your Heart Makes 鋼琴譜，三種版本：數字簡譜、C 大調簡單版五線譜、降 E 大調中等版（爵士和聲）。可先看前 4 行、聽完整音檔，付款後立刻下載 PDF。",
+        "cards": ["dream-jianpu", "dream-easy", "dream-medium"],
+        "hints": ["不會看五線譜也能彈", "剛學琴的人，C 大調", "彈過一陣子、喜歡爵士和聲，降 E 大調"],
+        "same": True,
+    },
+    {
         "slug": "lian-ren",
         "name": "戀人",
         "en": "Lian Ren",

@@ -217,6 +217,27 @@ export const CATALOG = {
     price: 100,
     file: 'sanbai-medium.pdf',
   },
+  'dream-jianpu': {
+    id: 'dream-jianpu',
+    title: 'A Dream Is a Wish Your Heart Makes（簡單版・簡譜）',
+    subtitle: '仙履奇緣 Cinderella・鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'dream-jianpu.pdf',
+  },
+  'dream-easy': {
+    id: 'dream-easy',
+    title: 'A Dream Is a Wish Your Heart Makes（簡單版・五線譜）',
+    subtitle: '仙履奇緣 Cinderella・鋼琴簡單版・五線譜',
+    price: 80,
+    file: 'dream-easy.pdf',
+  },
+  'dream-medium': {
+    id: 'dream-medium',
+    title: 'A Dream Is a Wish Your Heart Makes（中等版・五線譜）',
+    subtitle: '仙履奇緣 Cinderella・鋼琴中等版・五線譜（降 E 大調）',
+    price: 100,
+    file: 'dream-medium.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',
