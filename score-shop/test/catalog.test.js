@@ -37,6 +37,9 @@ describe('catalog', () => {
     expect(getItem('dream-jianpu').price).toBe(80);
     expect(getItem('dream-easy').price).toBe(80);
     expect(getItem('dream-medium').price).toBe(100);
+    expect(getItem('alone-jianpu').price).toBe(80);
+    expect(getItem('alone-easy').price).toBe(80);
+    expect(getItem('alone-medium').price).toBe(100);
     expect(getItem('umi-easy-staff').price).toBe(80);
     expect(getItem('umi-easy-jianpu').price).toBe(80);
     expect(getItem('umi-original').price).toBe(100);

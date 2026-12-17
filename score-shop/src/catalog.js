@@ -238,6 +238,27 @@ export const CATALOG = {
     price: 100,
     file: 'dream-medium.pdf',
   },
+  'alone-jianpu': {
+    id: 'alone-jianpu',
+    title: 'You Are Not Alone（簡單版・簡譜）',
+    subtitle: 'Michael Jackson・鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'alone-jianpu.pdf',
+  },
+  'alone-easy': {
+    id: 'alone-easy',
+    title: 'You Are Not Alone（簡單版・五線譜）',
+    subtitle: 'Michael Jackson・鋼琴簡單版・五線譜',
+    price: 80,
+    file: 'alone-easy.pdf',
+  },
+  'alone-medium': {
+    id: 'alone-medium',
+    title: 'You Are Not Alone（中等版・五線譜）',
+    subtitle: 'Michael Jackson・鋼琴中等版・五線譜（B 大調）',
+    price: 100,
+    file: 'alone-medium.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',

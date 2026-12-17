@@ -77,6 +77,18 @@ SONGS = [
         "same": True,
     },
     {
+        "slug": "you-are-not-alone",
+        "name": "You Are Not Alone",
+        "sub": "Michael Jackson",
+        "by": "Michael Jackson",
+        "title": "You Are Not Alone 鋼琴譜 Piano Sheet Music｜Michael Jackson｜簡譜・五線譜｜Marco Yeh 改編",
+        "credit": "演唱：Michael Jackson・作曲：R. Kelly・鋼琴改編：Marco Yeh",
+        "description": "Michael Jackson〈You Are Not Alone〉鋼琴譜，三種版本：數字簡譜、C 大調簡單版五線譜、B 大調中等版（更豐富的和聲）。可先看前 4 行、聽完整音檔，付款後立刻下載 PDF。",
+        "cards": ["alone-jianpu", "alone-easy", "alone-medium"],
+        "hints": ["不會看五線譜也能彈", "剛學琴的人，C 大調", "彈過一陣子、想要更豐富的聲音，B 大調"],
+        "same": True,
+    },
+    {
         "slug": "lian-ren",
         "name": "戀人",
         "en": "Lian Ren",
