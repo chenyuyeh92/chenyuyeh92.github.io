@@ -153,3 +153,8 @@ python3 -m pytest -q tools/test_make_preview.py
 - 歌曲頁 `sheet-music/you-are-not-alone/`。`alone-jianpu`（簡單版・簡譜，C 調，2 頁）NT$80、`alone-easy`（簡單版・五線譜，C 大調，2 頁）NT$80、`alone-medium`（中等版・五線譜，B 大調，3 頁）NT$100。價格、分類照仙履奇緣（負責人沒說價錢，沿用同一組）。
 - 簡譜和簡單版共用 `audio/alone-easy.mp3`（3 分 15 秒，♩=66），中等版用 `audio/alone-medium.mp3`（3 分 24 秒，♩=63）。配對先用檔名有沒有 C，再用長度比（204/195=1.046，對 66/63=1.048）確認，沒有人耳聽過。
 - 預覽 `--cut 1:0.692`（簡譜）、`1:0.61`（簡單版）、`1:0.972`（中等版第 1 頁剛好 4 行，整頁清楚、第 2–3 頁馬賽克）。雲端 PDF 比對一致，商店已部署，三個購買頁曲名價格正確。
+
+### 2026-12-18 新增 Billie Jean（Michael Jackson）
+- 歌曲頁 `sheet-music/billie-jean/`。`billie-jianpu`（簡單版・簡譜，C 調／A 小調，4 頁）NT$80、`billie-easy`（簡單版・五線譜，A 小調，4 頁）NT$80、`billie-funk`（中等華麗版・Funk Ver.，升 F 小調，4 頁，分類 medium）NT$120。價格是負責人說的（簡單版 80、中等華麗版 120）。
+- 簡譜和簡單版共用 `audio/billie-easy.mp3`（3 分 27 秒，♩=108，檔名尾巴 A），Funk 版用 `audio/billie-funk.mp3`（3 分 28 秒，♩=108）。速度相同所以不能靠長度比，配對只靠檔名（有 Funk 的是 Funk 版），沒有人耳聽過。
+- 預覽 `--cut 1:0.804`（簡譜）、`1:0.688`（簡單版）、`1:0.681`（Funk 版），都露前 4 行。`make-song-pages.py` 的 `EN_PARTS` 加了「Funk Ver.」。雲端 PDF 比對一致，商店已部署，三個購買頁曲名價格正確。
