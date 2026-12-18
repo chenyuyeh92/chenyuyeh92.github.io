@@ -40,6 +40,9 @@ describe('catalog', () => {
     expect(getItem('alone-jianpu').price).toBe(80);
     expect(getItem('alone-easy').price).toBe(80);
     expect(getItem('alone-medium').price).toBe(100);
+    expect(getItem('billie-jianpu').price).toBe(80);
+    expect(getItem('billie-easy').price).toBe(80);
+    expect(getItem('billie-funk').price).toBe(120);
     expect(getItem('umi-easy-staff').price).toBe(80);
     expect(getItem('umi-easy-jianpu').price).toBe(80);
     expect(getItem('umi-original').price).toBe(100);

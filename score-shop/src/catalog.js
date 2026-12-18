@@ -259,6 +259,27 @@ export const CATALOG = {
     price: 100,
     file: 'alone-medium.pdf',
   },
+  'billie-jianpu': {
+    id: 'billie-jianpu',
+    title: 'Billie Jean（簡單版・簡譜）',
+    subtitle: 'Michael Jackson・鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'billie-jianpu.pdf',
+  },
+  'billie-easy': {
+    id: 'billie-easy',
+    title: 'Billie Jean（簡單版・五線譜）',
+    subtitle: 'Michael Jackson・鋼琴簡單版・五線譜',
+    price: 80,
+    file: 'billie-easy.pdf',
+  },
+  'billie-funk': {
+    id: 'billie-funk',
+    title: 'Billie Jean（中等華麗版・Funk Ver.）',
+    subtitle: 'Michael Jackson・鋼琴中等華麗版 Funk Ver.・五線譜（升 F 小調）',
+    price: 120,
+    file: 'billie-funk.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',

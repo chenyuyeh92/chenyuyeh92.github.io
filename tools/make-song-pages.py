@@ -89,6 +89,18 @@ SONGS = [
         "same": True,
     },
     {
+        "slug": "billie-jean",
+        "name": "Billie Jean",
+        "sub": "Michael Jackson",
+        "by": "Michael Jackson",
+        "title": "Billie Jean 鋼琴譜 Piano Sheet Music｜Michael Jackson｜簡譜・五線譜・Funk 版｜Marco Yeh 改編",
+        "credit": "演唱・作曲：Michael Jackson・鋼琴改編：Marco Yeh",
+        "description": "Michael Jackson〈Billie Jean〉鋼琴譜，三種版本：數字簡譜、A 小調簡單版五線譜、升 F 小調中等華麗版（Funk Ver.）。可先看前 4 行、聽完整音檔，付款後立刻下載 PDF。",
+        "cards": ["billie-jianpu", "billie-easy", "billie-funk"],
+        "hints": ["不會看五線譜也能彈", "剛學琴的人，A 小調", "彈過一陣子、想彈出 Funk 律動，升 F 小調"],
+        "same": True,
+    },
+    {
         "slug": "lian-ren",
         "name": "戀人",
         "en": "Lian Ren",
@@ -257,7 +269,7 @@ EN_PARTS = {
     "簡單版": "Easy", "簡易版": "Easy", "簡樸版": "Simple", "中等版": "Intermediate", "中等華麗版": "Intermediate",
     "原調版": "Original key", "爵士版": "Jazz", "簡譜": "Numbered notation", "五線譜": "Staff notation",
     "鋼琴獨奏": "Piano solo", "鋼琴獨奏版": "Piano solo", "四手聯彈": "Piano duet", "師生合奏版": "Teacher & student duet",
-    "歌譜": "Lead sheet",
+    "歌譜": "Lead sheet", "Funk Ver.": "Funk version",
 }
 MARK_A = "      <!-- 目錄開始：由 tools/make-song-pages.py 產生，不要手改；卡片資料在 tools/score-cards.html -->\n"
 MARK_B = "      <!-- 目錄結束 -->\n"
