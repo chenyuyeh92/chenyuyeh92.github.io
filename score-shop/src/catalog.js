@@ -280,6 +280,13 @@ export const CATALOG = {
     price: 120,
     file: 'billie-funk.pdf',
   },
+  'get-lucky-funk': {
+    id: 'get-lucky-funk',
+    title: 'Get Lucky（中等華麗版・Funk Ver.）',
+    subtitle: 'Daft Punk・鋼琴中等華麗版 Funk Ver.・五線譜（升 F 小調）',
+    price: 100,
+    file: 'get-lucky-funk.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',

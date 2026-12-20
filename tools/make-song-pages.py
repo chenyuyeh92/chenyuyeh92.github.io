@@ -101,6 +101,17 @@ SONGS = [
         "same": True,
     },
     {
+        "slug": "get-lucky",
+        "name": "Get Lucky",
+        "sub": "Daft Punk",
+        "by": "Daft Punk",
+        "title": "Get Lucky 鋼琴譜 Piano Sheet Music｜Daft Punk｜Funk 版五線譜｜Marco Yeh 改編",
+        "credit": "演唱：Daft Punk feat. Pharrell Williams・作曲：Thomas Bangalter、Guy-Manuel de Homem-Christo、Nile Rodgers、Pharrell Williams・鋼琴改編：Marco Yeh",
+        "description": "Daft Punk〈Get Lucky〉鋼琴譜，中等華麗版（Funk Ver.）五線譜。可先看前 4 行、聽完整音檔，付款後立刻下載 PDF。",
+        "cards": ["get-lucky-funk"],
+        "hints": ["彈過一陣子、想彈出 Funk 律動，升 F 小調"],
+    },
+    {
         "slug": "lian-ren",
         "name": "戀人",
         "en": "Lian Ren",
