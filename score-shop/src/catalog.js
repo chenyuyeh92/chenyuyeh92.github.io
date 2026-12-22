@@ -287,6 +287,27 @@ export const CATALOG = {
     price: 100,
     file: 'get-lucky-funk.pdf',
   },
+  'yakusoku-jianpu': {
+    id: 'yakusoku-jianpu',
+    title: '世界の約束（簡單版・簡譜）',
+    subtitle: '霍爾的移動城堡・鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'yakusoku-jianpu.pdf',
+  },
+  'yakusoku-easy': {
+    id: 'yakusoku-easy',
+    title: '世界の約束（簡單版・五線譜）',
+    subtitle: '霍爾的移動城堡・鋼琴簡單版・五線譜',
+    price: 80,
+    file: 'yakusoku-easy.pdf',
+  },
+  'yakusoku-medium': {
+    id: 'yakusoku-medium',
+    title: '世界の約束（中等版・五線譜）',
+    subtitle: '霍爾的移動城堡・鋼琴中等版・五線譜（降 D 大調）',
+    price: 100,
+    file: 'yakusoku-medium.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',

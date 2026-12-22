@@ -162,3 +162,8 @@ python3 -m pytest -q tools/test_make_preview.py
 ### 2026-12-20 新增 Get Lucky（Daft Punk）
 - 歌曲頁 `sheet-music/get-lucky/`。只有一個版本 `get-lucky-funk`（中等華麗版・Funk Ver.，升 F 小調，3 頁，分類 medium）NT$100（負責人說的價格）。版本名稱照 Billie Jean 的 Funk 版。
 - 音檔 `audio/get-lucky-funk.mp3`（2 分 16 秒，♩=116）。預覽 `--cut 1:0.691`，露前 4 行。雲端 PDF 比對一致，商店已部署，購買頁曲名價格正確。
+
+### 2026-12-22 新增 世界の約束（霍爾的移動城堡）
+- 歌曲頁 `sheet-music/sekai-no-yakusoku/`。`yakusoku-jianpu`（簡單版・簡譜，C 調，2 頁）NT$80、`yakusoku-easy`（簡單版・五線譜，C 大調，2 頁）NT$80、`yakusoku-medium`（中等版・五線譜，降 D 大調，5 頁）NT$100。負責人說「一樣」，沿用這組價格。
+- 簡譜和簡單版共用 `audio/yakusoku-easy.mp3`（1 分 57 秒，檔名尾巴 C），中等版用 `audio/yakusoku-medium.mp3`（3 分 32 秒，檔名尾巴 D）。沒有人耳聽過。
+- 預覽 `--cut 1:0.692`（簡譜）、`1:0.612`（簡單版）、`1:0.7`（中等版），都露前 4 行。雲端 PDF 比對一致，商店已部署，三個購買頁曲名價格正確。
