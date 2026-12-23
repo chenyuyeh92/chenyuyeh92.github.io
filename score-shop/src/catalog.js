@@ -308,6 +308,20 @@ export const CATALOG = {
     price: 100,
     file: 'yakusoku-medium.pdf',
   },
+  'stayin-jianpu': {
+    id: 'stayin-jianpu',
+    title: 'Stayin\' Alive（簡單版・簡譜）',
+    subtitle: 'Bee Gees・鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'stayin-jianpu.pdf',
+  },
+  'stayin-easy': {
+    id: 'stayin-easy',
+    title: 'Stayin\' Alive（簡單版・五線譜）',
+    subtitle: 'Bee Gees・鋼琴簡單版・五線譜（A 小調）',
+    price: 80,
+    file: 'stayin-easy.pdf',
+  },
   'stayin-funk': {
     id: 'stayin-funk',
     title: 'Stayin\' Alive（Funk Ver.）',
