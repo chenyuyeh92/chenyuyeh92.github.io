@@ -167,3 +167,8 @@ python3 -m pytest -q tools/test_make_preview.py
 - 歌曲頁 `sheet-music/sekai-no-yakusoku/`。`yakusoku-jianpu`（簡單版・簡譜，C 調，2 頁）NT$80、`yakusoku-easy`（簡單版・五線譜，C 大調，2 頁）NT$80、`yakusoku-medium`（中等版・五線譜，降 D 大調，5 頁）NT$100。負責人說「一樣」，沿用這組價格。
 - 簡譜和簡單版共用 `audio/yakusoku-easy.mp3`（1 分 57 秒，檔名尾巴 C），中等版用 `audio/yakusoku-medium.mp3`（3 分 32 秒，檔名尾巴 D）。沒有人耳聽過。
 - 預覽 `--cut 1:0.692`（簡譜）、`1:0.612`（簡單版）、`1:0.7`（中等版），都露前 4 行。雲端 PDF 比對一致，商店已部署，三個購買頁曲名價格正確。
+
+### 2026-12-23 新增 Stayin' Alive（Bee Gees）
+- 歌曲頁 `sheet-music/stayin-alive/`。`stayin-funk`（Funk Ver.，F 小調，♩=104，3 頁）、`stayin-ragtime`（Ragtime Ver.，F 小調，♩=80，3 頁），都是分類 medium、各 NT$100。負責人沒寫價格，暫照 Get Lucky 的 Funk 版。
+- 音檔 `audio/stayin-funk.mp3`（2 分 27 秒）、`audio/stayin-ragtime.mp3`（2 分 36 秒），依檔名配對，沒有人耳聽過。
+- 預覽 `--cut 1:0.815`，都露前 4 行。`EN_PARTS` 加了「Ragtime Ver.」。雲端 PDF 比對一致，商店已部署，兩個購買頁曲名價格正確。

@@ -308,6 +308,20 @@ export const CATALOG = {
     price: 100,
     file: 'yakusoku-medium.pdf',
   },
+  'stayin-funk': {
+    id: 'stayin-funk',
+    title: 'Stayin\' Alive（Funk Ver.）',
+    subtitle: 'Bee Gees・鋼琴 Funk Ver.・五線譜（F 小調）',
+    price: 100,
+    file: 'stayin-funk.pdf',
+  },
+  'stayin-ragtime': {
+    id: 'stayin-ragtime',
+    title: 'Stayin\' Alive（Ragtime Ver.）',
+    subtitle: 'Bee Gees・鋼琴 Ragtime Ver.・五線譜（F 小調）',
+    price: 100,
+    file: 'stayin-ragtime.pdf',
+  },
   'umi-easy-staff': {
     id: 'umi-easy-staff',
     title: '海の声（簡單版・五線譜）',
