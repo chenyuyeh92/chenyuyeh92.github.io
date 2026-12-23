@@ -172,3 +172,8 @@ python3 -m pytest -q tools/test_make_preview.py
 - 歌曲頁 `sheet-music/stayin-alive/`。`stayin-funk`（Funk Ver.，F 小調，♩=104，3 頁）、`stayin-ragtime`（Ragtime Ver.，F 小調，♩=80，3 頁），都是分類 medium、各 NT$100。負責人沒寫價格，暫照 Get Lucky 的 Funk 版。
 - 音檔 `audio/stayin-funk.mp3`（2 分 27 秒）、`audio/stayin-ragtime.mp3`（2 分 36 秒），依檔名配對，沒有人耳聽過。
 - 預覽 `--cut 1:0.815`，都露前 4 行。`EN_PARTS` 加了「Ragtime Ver.」。雲端 PDF 比對一致，商店已部署，兩個購買頁曲名價格正確。
+
+### 2026-12-23 Stayin' Alive 換檔＋兩份簡單版
+- 負責人換了 Funk、Ragtime 的 PDF 和 MP3（檔名照舊 `stayin-funk`、`stayin-ragtime`，R2 直接覆蓋；長度和頁數沒變，價格仍 100）。
+- 新增 `stayin-jianpu`（簡譜，C 調／A 小調，2 頁）、`stayin-easy`（五線譜，A 小調，2 頁），各 NT$80（負責人說的），共用 `audio/stayin-easy.mp3`（1 分 53 秒，♩=104）。
+- 預覽 `--cut 1:0.684`（簡譜）、`1:0.669`（五線譜），Funk／Ragtime 仍 `1:0.815`，都露前 4 行。
