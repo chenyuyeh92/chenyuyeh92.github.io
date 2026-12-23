@@ -125,6 +125,17 @@ SONGS = [
         "same": True,
     },
     {
+        "slug": "stayin-alive",
+        "name": "Stayin' Alive",
+        "sub": "Bee Gees",
+        "by": "Bee Gees",
+        "title": "Stayin' Alive 鋼琴譜 Piano Sheet Music｜Bee Gees｜Funk 版・Ragtime 版五線譜｜Marco Yeh 改編",
+        "credit": "演唱：Bee Gees・作曲：Barry Gibb、Robin Gibb、Maurice Gibb・鋼琴改編：Marco Yeh",
+        "description": "Bee Gees〈Stayin' Alive〉鋼琴譜，Funk 版和 Ragtime 版五線譜。可先看前 4 行、聽完整音檔，付款後立刻下載 PDF。",
+        "cards": ["stayin-funk", "stayin-ragtime"],
+        "hints": ["想彈出 Funk 律動，速度 104，F 小調", "想彈 Ragtime（散拍）風格，速度 80，F 小調"],
+    },
+    {
         "slug": "lian-ren",
         "name": "戀人",
         "en": "Lian Ren",
@@ -293,7 +304,7 @@ EN_PARTS = {
     "簡單版": "Easy", "簡易版": "Easy", "簡樸版": "Simple", "中等版": "Intermediate", "中等華麗版": "Intermediate",
     "原調版": "Original key", "爵士版": "Jazz", "簡譜": "Numbered notation", "五線譜": "Staff notation",
     "鋼琴獨奏": "Piano solo", "鋼琴獨奏版": "Piano solo", "四手聯彈": "Piano duet", "師生合奏版": "Teacher & student duet",
-    "歌譜": "Lead sheet", "Funk Ver.": "Funk version",
+    "歌譜": "Lead sheet", "Funk Ver.": "Funk version", "Ragtime Ver.": "Ragtime version",
 }
 MARK_A = "      <!-- 目錄開始：由 tools/make-song-pages.py 產生，不要手改；卡片資料在 tools/score-cards.html -->\n"
 MARK_B = "      <!-- 目錄結束 -->\n"
