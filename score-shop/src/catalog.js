@@ -308,6 +308,27 @@ export const CATALOG = {
     price: 100,
     file: 'yakusoku-medium.pdf',
   },
+  'sora-you-jianpu': {
+    id: 'sora-you-jianpu',
+    title: '널 (You)（簡單版・簡譜）',
+    subtitle: 'Lee Sora・鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'sora-you-jianpu.pdf',
+  },
+  'sora-you-easy': {
+    id: 'sora-you-easy',
+    title: '널 (You)（簡單版・五線譜）',
+    subtitle: 'Lee Sora・鋼琴簡單版・五線譜（C 大調）',
+    price: 80,
+    file: 'sora-you-easy.pdf',
+  },
+  'sora-you-medium': {
+    id: 'sora-you-medium',
+    title: '널 (You)（中等版・五線譜）',
+    subtitle: 'Lee Sora・鋼琴中等版・五線譜（B 大調）',
+    price: 100,
+    file: 'sora-you-medium.pdf',
+  },
   'stayin-jianpu': {
     id: 'stayin-jianpu',
     title: 'Stayin\' Alive（簡單版・簡譜）',
