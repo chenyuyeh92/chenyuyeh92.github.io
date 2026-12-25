@@ -177,3 +177,9 @@ python3 -m pytest -q tools/test_make_preview.py
 - 負責人換了 Funk、Ragtime 的 PDF 和 MP3（檔名照舊 `stayin-funk`、`stayin-ragtime`，R2 直接覆蓋；長度和頁數沒變，價格仍 100）。
 - 新增 `stayin-jianpu`（簡譜，C 調／A 小調，2 頁）、`stayin-easy`（五線譜，A 小調，2 頁），各 NT$80（負責人說的），共用 `audio/stayin-easy.mp3`（1 分 53 秒，♩=104）。
 - 預覽 `--cut 1:0.684`（簡譜）、`1:0.669`（五線譜），Funk／Ragtime 仍 `1:0.815`，都露前 4 行。
+
+### 2026-12-25 新增 널 (You)（Lee Sora）三份＋歌曲頁
+- 商品：`sora-you-jianpu`（簡譜，C 調，2 頁，NT$80）、`sora-you-easy`（五線譜，C 大調，2 頁，NT$80）、`sora-you-medium`（中等版，B 大調，3 頁，NT$100）。價格是照之前同型三版本的慣例定的（負責人這次沒說）。
+- 音檔：簡單版兩份共用 `audio/sora-you-easy.mp3`（2 分 22 秒）；中等版 `audio/sora-you-medium.mp3`（3 分 48 秒）。
+- 預覽 cut：medium `1:0.81`、jianpu `1:0.875`、easy `1:0.945`，都露前 4 行。
+- 歌曲頁 `sheet-music/lee-sora-you/`。
