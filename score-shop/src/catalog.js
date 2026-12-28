@@ -259,6 +259,27 @@ export const CATALOG = {
     price: 100,
     file: 'alone-medium.pdf',
   },
+  'smooth-jianpu': {
+    id: 'smooth-jianpu',
+    title: 'Smooth Criminal（簡單版・簡譜）',
+    subtitle: 'Michael Jackson・鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'smooth-jianpu.pdf',
+  },
+  'smooth-easy': {
+    id: 'smooth-easy',
+    title: 'Smooth Criminal（簡單版・五線譜）',
+    subtitle: 'Michael Jackson・鋼琴簡單版・五線譜（A 小調）',
+    price: 80,
+    file: 'smooth-easy.pdf',
+  },
+  'smooth-funk': {
+    id: 'smooth-funk',
+    title: 'Smooth Criminal（Funk Ver.）',
+    subtitle: 'Michael Jackson・鋼琴 Funk Ver.・五線譜（A 小調）',
+    price: 100,
+    file: 'smooth-funk.pdf',
+  },
   'billie-jianpu': {
     id: 'billie-jianpu',
     title: 'Billie Jean（簡單版・簡譜）',

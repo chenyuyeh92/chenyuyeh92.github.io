@@ -149,6 +149,18 @@ SONGS = [
         "same": True,
     },
     {
+        "slug": "smooth-criminal",
+        "name": "Smooth Criminal",
+        "sub": "Michael Jackson",
+        "by": "Michael Jackson",
+        "title": "Smooth Criminal 鋼琴譜 Piano Sheet Music｜Michael Jackson｜簡譜・五線譜・Funk 版｜Marco Yeh 改編",
+        "credit": "演唱・作曲：Michael Jackson・鋼琴改編：Marco Yeh",
+        "description": "Michael Jackson〈Smooth Criminal〉鋼琴譜，三種版本：數字簡譜、A 小調簡單版五線譜、Funk Ver.。可先看前 4 行、聽完整音檔，付款後立刻下載 PDF。",
+        "cards": ["smooth-jianpu", "smooth-easy", "smooth-funk"],
+        "hints": ["不會看五線譜也能彈", "剛學琴的人，A 小調", "彈過一陣子、想彈出 Funk 律動"],
+        "same": True,
+    },
+    {
         "slug": "lian-ren",
         "name": "戀人",
         "en": "Lian Ren",
