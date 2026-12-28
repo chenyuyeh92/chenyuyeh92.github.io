@@ -47,6 +47,9 @@ describe('catalog', () => {
     expect(getItem('yakusoku-jianpu').price).toBe(80);
     expect(getItem('yakusoku-easy').price).toBe(80);
     expect(getItem('yakusoku-medium').price).toBe(100);
+    expect(getItem('smooth-jianpu').price).toBe(80);
+    expect(getItem('smooth-easy').price).toBe(80);
+    expect(getItem('smooth-funk').price).toBe(100);
     expect(getItem('sora-you-jianpu').price).toBe(80);
     expect(getItem('sora-you-easy').price).toBe(80);
     expect(getItem('sora-you-medium').price).toBe(100);

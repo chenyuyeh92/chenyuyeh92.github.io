@@ -183,3 +183,9 @@ python3 -m pytest -q tools/test_make_preview.py
 - 音檔：簡單版兩份共用 `audio/sora-you-easy.mp3`（2 分 22 秒）；中等版 `audio/sora-you-medium.mp3`（3 分 48 秒）。
 - 預覽 cut：medium `1:0.81`、jianpu `1:0.875`、easy `1:0.945`，都露前 4 行。
 - 歌曲頁 `sheet-music/lee-sora-you/`。
+
+### 2026-12-28 新增 Smooth Criminal（Michael Jackson）三份＋歌曲頁
+- 商品：`smooth-jianpu`（簡譜，C 調／A 小調，2 頁，NT$80）、`smooth-easy`（五線譜，A 小調，2 頁，NT$80）、`smooth-funk`（Funk Ver.，A 小調，3 頁，NT$100）。價格照之前的慣例定的（負責人這次沒說）。
+- 音檔：簡單版兩份共用 `audio/smooth-easy.mp3`（1 分 51 秒，♩=104）；Funk `audio/smooth-funk.mp3`（2 分 19 秒，♩=118）。
+- 預覽 cut：jianpu `1:0.718`、easy／funk `1:0.68`，都露前 4 行。
+- 歌曲頁 `sheet-music/smooth-criminal/`。
