@@ -189,3 +189,9 @@ python3 -m pytest -q tools/test_make_preview.py
 - 音檔：簡單版兩份共用 `audio/smooth-easy.mp3`（1 分 51 秒，♩=104）；Funk `audio/smooth-funk.mp3`（2 分 19 秒，♩=118）。
 - 預覽 cut：jianpu `1:0.718`、easy／funk `1:0.68`，都露前 4 行。
 - 歌曲頁 `sheet-music/smooth-criminal/`。
+
+### 2026-12-30 新增 Velours（Anomalie）＋歌曲頁
+- 商品：`velours`（鋼琴獨奏版五線譜，升 G 小調，2 頁，中高級，NT$120，負責人定的）。
+- 音檔：`audio/velours.mp3`（2 分 4 秒）。
+- 預覽 cut：`1:0.60`，露前 4 行。
+- 歌曲頁 `sheet-music/velours/`。

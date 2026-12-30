@@ -161,6 +161,17 @@ SONGS = [
         "same": True,
     },
     {
+        "slug": "velours",
+        "name": "Velours",
+        "sub": "Anomalie",
+        "by": "Anomalie",
+        "title": "Velours 鋼琴譜 Piano Sheet Music｜Anomalie｜鋼琴獨奏版五線譜｜Marco Yeh 改編",
+        "credit": "原曲：Anomalie・鋼琴改編：Marco Yeh",
+        "description": "Anomalie〈Velours〉鋼琴譜，鋼琴獨奏版五線譜（升 G 小調）。可先看前 4 行、聽完整音檔，付款後立刻下載 PDF。",
+        "cards": ["velours"],
+        "hints": ["彈琴多年、喜歡爵士和聲與律動，升 G 小調"],
+    },
+    {
         "slug": "lian-ren",
         "name": "戀人",
         "en": "Lian Ren",
