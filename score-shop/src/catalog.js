@@ -280,6 +280,13 @@ export const CATALOG = {
     price: 100,
     file: 'smooth-funk.pdf',
   },
+  'velours': {
+    id: 'velours',
+    title: 'Velours（鋼琴獨奏版）',
+    subtitle: 'Anomalie・鋼琴獨奏版・五線譜（升 G 小調）',
+    price: 120,
+    file: 'velours.pdf',
+  },
   'billie-jianpu': {
     id: 'billie-jianpu',
     title: 'Billie Jean（簡單版・簡譜）',
