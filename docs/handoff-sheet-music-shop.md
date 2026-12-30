@@ -199,3 +199,8 @@ python3 -m pytest -q tools/test_make_preview.py
 ### 2026-12-30 新增兩首免費聖誕歌
 - `sheet-music/free/jingle-bells-easy.pdf`（2 頁）、`we-wish-you-a-merry-christmas-easy.pdf`（1 頁），都是 C 大調簡易版，沒有音檔，不經過商店。
 - 歌曲頁 `sheet-music/jingle-bells/`、`sheet-music/we-wish-you-a-merry-christmas/`。
+
+### 2026-12-30 新增免費樂譜 Passacaglia 三份
+- `sheet-music/free/passacaglia-jianpu.pdf`（2 頁）、`passacaglia-easy.pdf`（2 頁）、`passacaglia-medium.pdf`（4 頁），A 小調，不經過商店。
+- 音檔：簡單版兩份共用 `audio/passacaglia-easy.mp3`（1 分 38 秒）；中等版 `audio/passacaglia-medium.mp3`（2 分 23 秒）。
+- 歌曲頁 `sheet-music/passacaglia/`。
