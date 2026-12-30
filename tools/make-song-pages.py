@@ -315,6 +315,22 @@ SONGS = [
         "hints": ["彈過一陣子的人，C 大調"],
     },
     {
+        "slug": "jingle-bells",
+        "name": "Jingle Bells",
+        "sub": "聖誕歌・免費",
+        "credit": "作曲：James Pierpont・鋼琴改編：Marco Yeh",
+        "cards": ["jingle-bells-easy"],
+        "hints": ["初學者，右手旋律、左手一個音"],
+    },
+    {
+        "slug": "we-wish-you-a-merry-christmas",
+        "name": "We Wish You a Merry Christmas",
+        "sub": "聖誕歌・免費",
+        "credit": "英國傳統民謠・鋼琴改編：Marco Yeh",
+        "cards": ["we-wish-you-a-merry-christmas-easy"],
+        "hints": ["初學者，右手旋律、左手一個音"],
+    },
+    {
         "slug": "deck-the-halls",
         "name": "Deck the Halls",
         "sub": "聖誕歌・免費",

@@ -195,3 +195,7 @@ python3 -m pytest -q tools/test_make_preview.py
 - 音檔：`audio/velours.mp3`（2 分 4 秒）。
 - 預覽 cut：`1:0.60`，露前 4 行。
 - 歌曲頁 `sheet-music/velours/`。
+
+### 2026-12-30 新增兩首免費聖誕歌
+- `sheet-music/free/jingle-bells-easy.pdf`（2 頁）、`we-wish-you-a-merry-christmas-easy.pdf`（1 頁），都是 C 大調簡易版，沒有音檔，不經過商店。
+- 歌曲頁 `sheet-music/jingle-bells/`、`sheet-music/we-wish-you-a-merry-christmas/`。
