@@ -315,6 +315,15 @@ SONGS = [
         "hints": ["彈過一陣子的人，C 大調"],
     },
     {
+        "slug": "passacaglia",
+        "name": "Passacaglia",
+        "sub": "帕薩卡利亞・免費",
+        "credit": "作曲：G. F. Handel – J. Halvorsen・鋼琴改編：Marco Yeh",
+        "cards": ["passacaglia-jianpu", "passacaglia-easy", "passacaglia-medium"],
+        "hints": ["不會看五線譜也能彈", "剛學琴的人", "彈過一陣子、想要更流動的聲音"],
+        "same": True,
+    },
+    {
         "slug": "jingle-bells",
         "name": "Jingle Bells",
         "sub": "聖誕歌・免費",
