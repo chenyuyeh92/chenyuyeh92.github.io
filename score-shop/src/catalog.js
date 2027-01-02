@@ -287,6 +287,27 @@ export const CATALOG = {
     price: 120,
     file: 'velours.pdf',
   },
+  'beastars-jianpu': {
+    id: 'beastars-jianpu',
+    title: 'BEASTARS（簡單版・簡譜）',
+    subtitle: '鋼琴簡單版・數字簡譜',
+    price: 80,
+    file: 'beastars-jianpu.pdf',
+  },
+  'beastars-easy': {
+    id: 'beastars-easy',
+    title: 'BEASTARS（簡單版・五線譜）',
+    subtitle: '鋼琴簡單版・五線譜（A 小調）',
+    price: 80,
+    file: 'beastars-easy.pdf',
+  },
+  'beastars-medium': {
+    id: 'beastars-medium',
+    title: 'BEASTARS（中等版）',
+    subtitle: '鋼琴中等版・五線譜（D 小調）',
+    price: 100,
+    file: 'beastars-medium.pdf',
+  },
   'billie-jianpu': {
     id: 'billie-jianpu',
     title: 'Billie Jean（簡單版・簡譜）',
