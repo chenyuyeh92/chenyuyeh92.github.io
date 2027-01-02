@@ -204,3 +204,9 @@ python3 -m pytest -q tools/test_make_preview.py
 - `sheet-music/free/passacaglia-jianpu.pdf`（2 頁）、`passacaglia-easy.pdf`（2 頁）、`passacaglia-medium.pdf`（4 頁），A 小調，不經過商店。
 - 音檔：簡單版兩份共用 `audio/passacaglia-easy.mp3`（1 分 38 秒）；中等版 `audio/passacaglia-medium.mp3`（2 分 23 秒）。
 - 歌曲頁 `sheet-music/passacaglia/`。
+
+### 2027-01-02 新增 BEASTARS -pf solo- 三份＋歌曲頁
+- 商品：`beastars-jianpu`（簡譜，A 小調，2 頁，NT$80）、`beastars-easy`（五線譜，A 小調，2 頁，NT$80）、`beastars-medium`（中等版，D 小調，3 頁，NT$100）。價格是負責人說的 80 和 100。
+- 音檔：簡單版兩份共用 `audio/beastars-easy.mp3`（1 分 47 秒）；中等版 `audio/beastars-medium.mp3`（2 分 36 秒）。
+- 預覽 cut：medium `1:0.80`、jianpu `1:0.73`、easy `1:0.675`，都露前 4 行。
+- 歌曲頁 `sheet-music/beastars/`。

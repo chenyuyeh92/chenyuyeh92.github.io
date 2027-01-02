@@ -172,6 +172,18 @@ SONGS = [
         "hints": ["彈琴多年、喜歡爵士和聲與律動，升 G 小調"],
     },
     {
+        "slug": "beastars",
+        "name": "BEASTARS",
+        "sub": "pf solo",
+        "by": "Satoru Kosaki、Ryuichi Takada",
+        "title": "BEASTARS 鋼琴譜 Piano Sheet Music｜簡譜・五線譜｜Marco Yeh 改編",
+        "credit": "作曲：Satoru Kosaki、Ryuichi Takada・鋼琴改編：Marco Yeh",
+        "description": "BEASTARS -pf solo- 鋼琴譜，三種版本：數字簡譜、A 小調簡單版五線譜、D 小調中等版。可先看前 4 行、聽完整音檔，付款後立刻下載 PDF。",
+        "cards": ["beastars-jianpu", "beastars-easy", "beastars-medium"],
+        "hints": ["不會看五線譜也能彈", "剛學琴的人，A 小調", "彈過一陣子、想要更豐富的和聲，D 小調"],
+        "same": True,
+    },
+    {
         "slug": "lian-ren",
         "name": "戀人",
         "en": "Lian Ren",
